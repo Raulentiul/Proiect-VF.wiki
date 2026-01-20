@@ -1,45 +1,5 @@
 # Tools
 
-## Models for Climatological and Single-Storm Analysis in "Quantifying the Influence of Climate on Storm Activity Using Machine Learning"
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.17150232
-- **Status:** Unknown
-- **Last updated:** 2025-09-18T06:47:33.880883+00:00
-
-### Description
-This repository contains the Python implementation of the convolutional neural network (CNN) architectures developed for the study ‘Quantifying the Influence of Climate on Storm Activity Using Machine Learning.’ The code provides the model definitions used in the analysis and can serve as a reference for reproducing or extending the results.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-- Python
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-- neural network verification techniques
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
 ## Data for Quantum suppression of cold reactions far from the $s$-wave energy limit
 
 - **Website:** N/A
@@ -80,6 +40,46 @@ This submission contains all the data in the manuscript of "Data for Quantum sup
 
 ---
 
+## Models for Climatological and Single-Storm Analysis in "Quantifying the Influence of Climate on Storm Activity Using Machine Learning"
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.17150232
+- **Status:** Unknown
+- **Last updated:** 2025-09-18T06:47:33.880883+00:00
+
+### Description
+This repository contains the Python implementation of the convolutional neural network (CNN) architectures developed for the study ‘Quantifying the Influence of Climate on Storm Activity Using Machine Learning.’ The code provides the model definitions used in the analysis and can serve as a reference for reproducing or extending the results.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+- Python
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+- neural network verification techniques
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
 ## Images Dataset for the Work of Phase Separation-based Antiviral Decoy Particles as Basis for Programmable Broad-spectrum Therapeutics
 
 - **Website:** N/A
@@ -90,6 +90,379 @@ This submission contains all the data in the manuscript of "Data for Quantum sup
 ### Description
 Images dataset for the work of Phase Separation-based Antiviral Decoy Particles as Basis for Programmable Broad-spectrum Therapeutics.
 Used for the code cited in the paper.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## Code for Phase Separation-based Antiviral Decoy Particles as Basis for Programmable Broad-spectrum Therapeutics
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.12789705
+- **Status:** Unknown
+- **Last updated:** 2024-07-21T08:39:32.842986+00:00
+
+### Description
+Code for the work of Phase Separation-based Antiviral Decoy Particles as Basis for Programmable Broad-spectrum Therapeutics.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+- MATLAB
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## KE equation solution
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.7954604
+- **Status:** Unknown
+- **Last updated:** 2023-05-22T02:26:54.529710+00:00
+
+### Description
+This function calculates the solution for the Kuo-Eliassen (KE) equation.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## A hidden technological assumption in patent law: The case of gene patents and the disclosure requirement
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.6979787
+- **Status:** Unknown
+- **Last updated:** 2024-07-16T06:40:25.237184+00:00
+
+### Description
+This is the peer reviewed version of the following article: [A hidden technological assumption in patent law: The case of gene patents and the disclosure requirement. The Journal of World Intellectual Property 22, 5-6 p272-288 (2019)], which has been published in final form at https://doi.org/10.1111/jwip.12130. This article may be used for non-commercial purposes in accordance with Wiley Terms and Conditions for Use of Self-Archived Versions: https://authorservices.wiley.com/author-resources/Journal-Authors/licensing/self-archiving.html#3. Deposited by shareyourpaper.org and openaccessbutton.org. We've taken reasonable steps to ensure this content doesn't violate copyright. However, if you think it does you can request a takedown by emailing help@openaccessbutton.org.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## Supplementary Proofs for ``Spatial Power Estimation via Riemannian Covariance Matching''
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.17181920
+- **Status:** Unknown
+- **Last updated:** 2025-09-23T07:13:45.115986+00:00
+
+### Description
+This document provides the complete derivations and proofs corresponding to the section ``Theoretical Analysis of the Matching Criteria'' in our manuscript ``Spatial Power Estimation via Riemannian Covariance Matching,'' currently under review at the IEEE Open Journal of Signal Processing. For completeness, we restate the relevant definitions and theorems before presenting the proofs.
+This document introduces no new results; its sole purpose is to provide detailed derivations and proofs that were omitted from the main paper due to space limitations.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## adfdffgd-do-not-use
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.7532584
+- **Status:** Unknown
+- **Last updated:** 2023-01-13T14:27:05.473384+00:00
+
+### Description
+Just for testing. 
+
+**Do not use this**
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## CIMA_Project_AI4Media
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.8188652
+- **Status:** Unknown
+- **Last updated:** 2023-07-29T02:27:04.494245+00:00
+
+### Description
+OSINT tools as part of the CIMA AI4Media project
+
+web_detect.py - Example image search code by Google. Useful for tracing the origins of a suspect image to identify potential mis-captioned or manipulated images.
+
+web_search.py - Example code for Web search by Google. Useful for retrieving fact-checks by keyword from fact-checking websites.
+
+twitter_search.py - Example code to search for tweets by keywords using the Twitter API.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## Extending COVID Risk Assessment Models with Ambient Sensors
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.7344404
+- **Status:** Unknown
+- **Last updated:** 2024-07-15T17:21:49.580892+00:00
+
+### Description
+COVID-19 pandemic has caused great loss in humanity. While its impacts on public health and socio-economy have been less severe, it is important to quantify the risk of infection for decision making. COVID Airborne Risk Assessment Calculator (CARA) is a web interface assessment tool developed by Henriques and colleagues from CERN. This study explores the possibility to extend the model by connecting it to sensors and supplying with updated indoor environmental data, with an ambition to improve the practicality and reliability of the model and create a sensor device that can communicate risk with occupants.
+
+In addition, carbon dioxide (CO2) is a common indicator for indoor air quality, ventilation, and even risk for airborne transmissive disease. This study attempts to incorporate data collected from a CO2 sensor for ventilation estimation and supply it as a parameter for the CARA model. Furthermore, a CO2-based transmission model from Rudnick & Milton was deployed for risk assessment with simple set up.
+
+This study has shown the feasibility in creating a sensor device for airborne risk assessment using a comprehensive or a simple model. It also promotes risk communication in multiple levels by creating multiple visualizations including sensor display and data dashboard. While focusing on COVID-19, the approach can be extended to other airborne transmissive diseases.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## 35 Years of the Technology Acceptance Model: Insights from Meta-analytic Structural Equation Modelling
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.11124570
+- **Status:** Unknown
+- **Last updated:** 2024-05-07T07:17:46.597875+00:00
+
+### Description
+The data files are scripts for R software.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+- C
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## Generalized pattern matching using orbit decomposition
+
+- **Website:** N/A
+- **DOI:** 10.1109/icip.2003.1247183
+- **Status:** Unknown
+- **Last updated:** 2024-08-02T14:58:03.375454+00:00
+
+### Description
+Motion estimation, motion detection and tracking invariably require finding a particular pattern in a set or sequence of images. The task involves finding appearances of a given pattern in an image under various transformations and at various locations. This process is of very high time complexity since a search must be implemented both in the transformation domain and in the spatial domain. Contributing to this complexity is the chosen distance metric that measures the similarity between patterns. The Euclidean distance, for example, may change drastically when a small transformation is applied to the pattern. Applying a different metric distance might be advantageous, though at the expense of loosing the norm structure of the Euclidean space. In this work we present a new method for fast search in the transformation domain, which can also be applied in metric spaces. The method is based on recursive decomposition of the transformation domain, and a rejection scheme, which enables the process to quickly reject as irrelevant large percentages of this decomposition.
 
 ### Used for
 (none)
@@ -275,348 +648,15 @@ Variables:
 
 ---
 
-## adfdffgd-do-not-use
+## Secure and Effectual Cloud Data Deduplication Verification
 
 - **Website:** N/A
-- **DOI:** 10.5281/zenodo.7532584
+- **DOI:** 10.31142/ijtsrd11501
 - **Status:** Unknown
-- **Last updated:** 2023-01-13T14:27:05.473384+00:00
+- **Last updated:** 2024-07-22T14:51:35.219991+00:00
 
 ### Description
-Just for testing. 
-
-**Do not use this**
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Extending COVID Risk Assessment Models with Ambient Sensors
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.7344404
-- **Status:** Unknown
-- **Last updated:** 2024-07-15T17:21:49.580892+00:00
-
-### Description
-COVID-19 pandemic has caused great loss in humanity. While its impacts on public health and socio-economy have been less severe, it is important to quantify the risk of infection for decision making. COVID Airborne Risk Assessment Calculator (CARA) is a web interface assessment tool developed by Henriques and colleagues from CERN. This study explores the possibility to extend the model by connecting it to sensors and supplying with updated indoor environmental data, with an ambition to improve the practicality and reliability of the model and create a sensor device that can communicate risk with occupants.
-
-In addition, carbon dioxide (CO2) is a common indicator for indoor air quality, ventilation, and even risk for airborne transmissive disease. This study attempts to incorporate data collected from a CO2 sensor for ventilation estimation and supply it as a parameter for the CARA model. Furthermore, a CO2-based transmission model from Rudnick & Milton was deployed for risk assessment with simple set up.
-
-This study has shown the feasibility in creating a sensor device for airborne risk assessment using a comprehensive or a simple model. It also promotes risk communication in multiple levels by creating multiple visualizations including sensor display and data dashboard. While focusing on COVID-19, the approach can be extended to other airborne transmissive diseases.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## CIMA_Project_AI4Media
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.8188652
-- **Status:** Unknown
-- **Last updated:** 2023-07-29T02:27:04.494245+00:00
-
-### Description
-OSINT tools as part of the CIMA AI4Media project
-
-web_detect.py - Example image search code by Google. Useful for tracing the origins of a suspect image to identify potential mis-captioned or manipulated images.
-
-web_search.py - Example code for Web search by Google. Useful for retrieving fact-checks by keyword from fact-checking websites.
-
-twitter_search.py - Example code to search for tweets by keywords using the Twitter API.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Code for Phase Separation-based Antiviral Decoy Particles as Basis for Programmable Broad-spectrum Therapeutics
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.12789705
-- **Status:** Unknown
-- **Last updated:** 2024-07-21T08:39:32.842986+00:00
-
-### Description
-Code for the work of Phase Separation-based Antiviral Decoy Particles as Basis for Programmable Broad-spectrum Therapeutics.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-- MATLAB
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## KE equation solution
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.7954604
-- **Status:** Unknown
-- **Last updated:** 2023-05-22T02:26:54.529710+00:00
-
-### Description
-This function calculates the solution for the Kuo-Eliassen (KE) equation.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Supplementary Proofs for ``Spatial Power Estimation via Riemannian Covariance Matching''
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.17181920
-- **Status:** Unknown
-- **Last updated:** 2025-09-23T07:13:45.115986+00:00
-
-### Description
-This document provides the complete derivations and proofs corresponding to the section ``Theoretical Analysis of the Matching Criteria'' in our manuscript ``Spatial Power Estimation via Riemannian Covariance Matching,'' currently under review at the IEEE Open Journal of Signal Processing. For completeness, we restate the relevant definitions and theorems before presenting the proofs.
-This document introduces no new results; its sole purpose is to provide detailed derivations and proofs that were omitted from the main paper due to space limitations.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## A hidden technological assumption in patent law: The case of gene patents and the disclosure requirement
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.6979787
-- **Status:** Unknown
-- **Last updated:** 2024-07-16T06:40:25.237184+00:00
-
-### Description
-This is the peer reviewed version of the following article: [A hidden technological assumption in patent law: The case of gene patents and the disclosure requirement. The Journal of World Intellectual Property 22, 5-6 p272-288 (2019)], which has been published in final form at https://doi.org/10.1111/jwip.12130. This article may be used for non-commercial purposes in accordance with Wiley Terms and Conditions for Use of Self-Archived Versions: https://authorservices.wiley.com/author-resources/Journal-Authors/licensing/self-archiving.html#3. Deposited by shareyourpaper.org and openaccessbutton.org. We've taken reasonable steps to ensure this content doesn't violate copyright. However, if you think it does you can request a takedown by emailing help@openaccessbutton.org.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## 35 Years of the Technology Acceptance Model: Insights from Meta-analytic Structural Equation Modelling
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.11124570
-- **Status:** Unknown
-- **Last updated:** 2024-05-07T07:17:46.597875+00:00
-
-### Description
-The data files are scripts for R software.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Generalized pattern matching using orbit decomposition
-
-- **Website:** N/A
-- **DOI:** 10.1109/icip.2003.1247183
-- **Status:** Unknown
-- **Last updated:** 2024-08-02T14:58:03.375454+00:00
-
-### Description
-Motion estimation, motion detection and tracking invariably require finding a particular pattern in a set or sequence of images. The task involves finding appearances of a given pattern in an image under various transformations and at various locations. This process is of very high time complexity since a search must be implemented both in the transformation domain and in the spatial domain. Contributing to this complexity is the chosen distance metric that measures the similarity between patterns. The Euclidean distance, for example, may change drastically when a small transformation is applied to the pattern. Applying a different metric distance might be advantageous, though at the expense of loosing the norm structure of the Euclidean space. In this work we present a new method for fast search in the transformation domain, which can also be applied in metric spaces. The method is based on recursive decomposition of the transformation domain, and a rejection scheme, which enables the process to quickly reject as irrelevant large percentages of this decomposition.
+Secure search techniques over encrypted cloud data allow an authorized user to query data files of interest by submitting encrypted query keywords to the cloud server in a privacy preserving manner. However, in practice, the returned query results may be incorrect or incomplete in the dishonest cloud environment. For example, the cloud server may intentionally omit some qualified results to save computational resources and communication overhead. Thus, a well functioning secure query system should provide a query results verification mechanism that allows the data user to verify results. In this paper, we design a secure, easily integrated, and fine grained query results verification mechanism, by which, given an encrypted query results set, the query user not only can verify the correctness of each data file in the set but also can further check how many or which qualified data files are not returned if the set is incomplete before decryption. The verification scheme is loose coupling to concrete secure search techniques and can be very easily integrated into any secure query scheme. We achieve the goal by constructing secure verification object for encrypted cloud data. Furthermore, a short signature technique with extremely small storage cost is proposed to guarantee the authenticity of verification object and a verification object request technique is presented to allow the query user to securely obtain the desired verification object. Performance evaluation shows that the proposed schemes are practical and efficient. Lingeshwaran. B | Tamilselvan. V | Vigneshwaran. V "Secure and Effectual Cloud Data Deduplication Verification" Published in International Journal of Trend in Scientific Research and Development (ijtsrd), ISSN: 2456-6470, Volume-2 | Issue-3 , April 2018, URL: https://www.ijtsrd.com/papers/ijtsrd11501.pdf
 
 ### Used for
 (none)
@@ -741,15 +781,15 @@ Prescriptive Decision Tree: A heuristic framework guiding model selection based 
 
 ---
 
-## Secure and Effectual Cloud Data Deduplication Verification
+## Accelerator Neutrino III_Electrons-4-Neutrinos (e4nu): Trailblazing the Precision Neutrino Oscillations Era
 
 - **Website:** N/A
-- **DOI:** 10.31142/ijtsrd11501
+- **DOI:** 10.5281/zenodo.6694492
 - **Status:** Unknown
-- **Last updated:** 2024-07-22T14:51:35.219991+00:00
+- **Last updated:** 2024-07-16T13:41:15.427757+00:00
 
 ### Description
-Secure search techniques over encrypted cloud data allow an authorized user to query data files of interest by submitting encrypted query keywords to the cloud server in a privacy preserving manner. However, in practice, the returned query results may be incorrect or incomplete in the dishonest cloud environment. For example, the cloud server may intentionally omit some qualified results to save computational resources and communication overhead. Thus, a well functioning secure query system should provide a query results verification mechanism that allows the data user to verify results. In this paper, we design a secure, easily integrated, and fine grained query results verification mechanism, by which, given an encrypted query results set, the query user not only can verify the correctness of each data file in the set but also can further check how many or which qualified data files are not returned if the set is incomplete before decryption. The verification scheme is loose coupling to concrete secure search techniques and can be very easily integrated into any secure query scheme. We achieve the goal by constructing secure verification object for encrypted cloud data. Furthermore, a short signature technique with extremely small storage cost is proposed to guarantee the authenticity of verification object and a verification object request technique is presented to allow the query user to securely obtain the desired verification object. Performance evaluation shows that the proposed schemes are practical and efficient. Lingeshwaran. B | Tamilselvan. V | Vigneshwaran. V "Secure and Effectual Cloud Data Deduplication Verification" Published in International Journal of Trend in Scientific Research and Development (ijtsrd), ISSN: 2456-6470, Volume-2 | Issue-3 , April 2018, URL: https://www.ijtsrd.com/papers/ijtsrd11501.pdf
+Plenary Talk from Neutrino 2022
 
 ### Used for
 (none)
@@ -821,15 +861,15 @@ In the context of an information society, developing ideological immunity among 
 
 ---
 
-## Accelerator Neutrino III_Electrons-4-Neutrinos (e4nu): Trailblazing the Precision Neutrino Oscillations Era
+## Comparison and Evaluation of different Antibiotics prescribed to Elderly Patients Post Extraction
 
 - **Website:** N/A
-- **DOI:** 10.5281/zenodo.6694492
+- **DOI:** 10.19070/2377-8075-21000386
 - **Status:** Unknown
-- **Last updated:** 2024-07-16T13:41:15.427757+00:00
+- **Last updated:** 2024-07-17T16:10:20.682443+00:00
 
 ### Description
-Plenary Talk from Neutrino 2022
+Antibiotics are not an alternative to dental intervention, they are an adjunct. Judicious use of antibiotics in conjugation with surgical therapy is the most appropriate method to treat Odontogenic infections. Antibiotic prescribing practices among general dentists and dental specialists among elderly patients remains poorly understood. Aim of the study was to compare and evaluate the various antibiotics prescribed to elderly patients post extraction. The patients records were reviewed and the data of patients who visited between June 2019 to March 2020 were analyzed. 4471 patients above the age of 40 years who underwent extractions were evaluated for the antibiotic prescribed post extraction and were included in the study. Retrospective analysis was done based on the collected data. Statistical analysis was performed in SPSS Software, data was analysed by descriptive and inferential statistics. Amoxicillin was the most commonly prescribed antibiotic post extraction (87.01%) and metronidazole was the second highest prescribed antibiotic post extraction (6.78%). Amoxicillin of dosage (500mg) was the most commonly administered antibiotic in the age group 40-65 years, Pearson Chi Square value- 434a ,p value-0.933 (statistically insignificant). From the present study we were able to conclude that Amoxicillin was the most commonly prescribed primary antibiotic among all the age groups. This was followed by Metronidazole and amoxicillin combinations with clavulanic acid and metronidazole. Age and gender did not influence the choice of antibiotic prescribed post extraction.
 
 ### Used for
 (none)
@@ -884,46 +924,6 @@ The entry into force of the Law of Ukraine "On Virtual Assets" will contribute t
 - will contribute to the increase of investments in the economy of Ukraine, in particular, by increasing the confidence of domestic and foreign investors as a result of the introduction of civilized and unified rules for the circulation of virtual assets; will reduce the share of the shadow economy associated with investments in virtual assets of citizens and enterprises in Ukraine;
 
 - will create the necessary and, at the same time, quite sufficient prerequisites for the adoption of the Law on Amendments to the Tax Code of Ukraine regarding the taxation of operations with virtual assets, and, accordingly, the prospect of receiving additional revenues for the State Budget of Ukraine.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Comparison and Evaluation of different Antibiotics prescribed to Elderly Patients Post Extraction
-
-- **Website:** N/A
-- **DOI:** 10.19070/2377-8075-21000386
-- **Status:** Unknown
-- **Last updated:** 2024-07-17T16:10:20.682443+00:00
-
-### Description
-Antibiotics are not an alternative to dental intervention, they are an adjunct. Judicious use of antibiotics in conjugation with surgical therapy is the most appropriate method to treat Odontogenic infections. Antibiotic prescribing practices among general dentists and dental specialists among elderly patients remains poorly understood. Aim of the study was to compare and evaluate the various antibiotics prescribed to elderly patients post extraction. The patients records were reviewed and the data of patients who visited between June 2019 to March 2020 were analyzed. 4471 patients above the age of 40 years who underwent extractions were evaluated for the antibiotic prescribed post extraction and were included in the study. Retrospective analysis was done based on the collected data. Statistical analysis was performed in SPSS Software, data was analysed by descriptive and inferential statistics. Amoxicillin was the most commonly prescribed antibiotic post extraction (87.01%) and metronidazole was the second highest prescribed antibiotic post extraction (6.78%). Amoxicillin of dosage (500mg) was the most commonly administered antibiotic in the age group 40-65 years, Pearson Chi Square value- 434a ,p value-0.933 (statistically insignificant). From the present study we were able to conclude that Amoxicillin was the most commonly prescribed primary antibiotic among all the age groups. This was followed by Metronidazole and amoxicillin combinations with clavulanic acid and metronidazole. Age and gender did not influence the choice of antibiotic prescribed post extraction.
 
 ### Used for
 (none)
@@ -1275,6 +1275,126 @@ Due to the increase in the number of divorces, questions and unresolved problems
 
 ---
 
+## Between Environment and  Demography: The Waste Crisis  and the Loss of Open Spaces
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.14568464
+- **Status:** Unknown
+- **Last updated:** 2025-03-17T13:08:51.234008+00:00
+
+### Description
+(none)
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## Code and sample data for multi-contrast generation and quantitative imaging using a transformer-based MRI framework (TBMF) with RF excitation embeddings
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.17712834
+- **Status:** Unknown
+- **Last updated:** 2025-11-30T16:59:03.550491+00:00
+
+### Description
+This repository contains sample human MRI data and trained neural networks for generating contrast-weighted and quantitative parameter maps. If used, please cite the following associated publication: Nagar, D., Ifrah, S., Finkelstein, A., Vladimirov, N., Zaiss, M., Perlman, O. Multi-Contrast Generation and Quantitative MRI using a Transformer-Based Framework with RF Excitation Embeddings. Communications Biology, 2025.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## Application of the Momentary fourier Transform to the SPECAN SAR Processing
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.36488
+- **Status:** Unknown
+- **Last updated:** 2024-08-04T05:16:57.125827+00:00
+
+### Description
+Publication in the conference proceedings of EUSIPCO, Rhodes, Greece, 1998
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
 ## Multi-Layer Perceptron Neural Network for an Offline Signature Verification System
 
 - **Website:** N/A
@@ -1302,46 +1422,6 @@ Signature verification using neural networks is characterized by the use of pre-
 
 ### Techniques
 - neural network verification techniques
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Quantifying Salt Crystallization Impact on Evaporation Dynamics from Porous Surfaces
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.12545536
-- **Status:** Unknown
-- **Last updated:** 2024-11-06T08:03:45.967208+00:00
-
-### Description
-The file contains cumulative evaporative mass losses during evaporation from sand columns saturated with 10%, 15%, and 20% NaCl solutions (mass basis).
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
 
 ### External tools
 (none)
@@ -1501,15 +1581,23 @@ Correspondence to: Samuel Bickel (samuel.bickel@usys.ethz.ch)
 
 ---
 
-## Code and sample data for multi-contrast generation and quantitative imaging using a transformer-based MRI framework (TBMF) with RF excitation embeddings
+## Sedimentary configuration and Cyclicity in The Late Triassic Mohilla formation, Southern Israel
 
 - **Website:** N/A
-- **DOI:** 10.5281/zenodo.17712834
+- **DOI:** 10.5281/zenodo.15656179
 - **Status:** Unknown
-- **Last updated:** 2025-11-30T16:59:03.550491+00:00
+- **Last updated:** 2025-06-13T10:11:27.131154+00:00
 
 ### Description
-This repository contains sample human MRI data and trained neural networks for generating contrast-weighted and quantitative parameter maps. If used, please cite the following associated publication: Nagar, D., Ifrah, S., Finkelstein, A., Vladimirov, N., Zaiss, M., Perlman, O. Multi-Contrast Generation and Quantitative MRI using a Transformer-Based Framework with RF Excitation Embeddings. Communications Biology, 2025.
+The Mohilla Formation of Carnian age (Late Triassic)  formed in the course of a long-term climatic transition from humid to arid, and coincided with relative sea level fall and reflooding. It was investigated in five outcrop sections at Ramon, and in seven boreholes across southern Israel.
+Material was investigated macroscopically in the field, as well as by optical and cathodoluminescence petrography in all sections. The carbonate fraction was analyzed for carbon and oxygen stable isotopes analysis. Grain size analysis of siliciclastics was on the shale lithology.
+The succession at Makhtesh Ramon consists of a pre-evaporite carbonate member, a main evaporite member, and a post-evaporite carbonate member , a subdivision that could be applied to all the studied sections. It is spatially quite variable, and six facies belts were identified:  mud flats, evaporite lagoons (dominating the Ramon outcrop), proximal shoals, evaporitic seaways, distal shoals and reef-like carbonate buildups. A facies model based primarily on the carbonate phases but including the evaporites and siliciclastics was constructed to track lateral changes at various scales. The morphology of the facies belts was attributed to early Mesozoic block faulting which generated a basin-and barrier paleogeography/paleobathymetry that controlled sedimentary patterns in the course of sea level rise and fall under episodes of emergence vs. drowning, restriction vs. opening of seaways.
+The Negev sections studied represent proximal shoals and evaporite lagoons of two localized sedimentary basins, the Ramon and Kurnub basins. Lateral and vertical types of facies changes were used to track the vertical/temporal evolution of the succession in both basins, and their subdivision into systems tracts; these included the initial regressive phase, a transgressive phase and a final regressive phase. Bounding surfaces of these systems tracts were used independently of the lithostratigraphy, and in the absence of reliable biostratigraphic constraints, to extend correlation into northern Israel and to the Arabian platform to equivalent sequences Tr60 and Tr70 of the Arabian Plate sequence stratigraphy framework,.
+Chemostratigraphic correlation was possible within the transgressive phase using stable isotopes of carbon, in the evaporite lagoon localities. This correlation shows that regional phases of water body stratification occurred in both basins that were likely to be connected to events of climate change.
+Data from this study and from archives (e.g. wirelogs) were used to discern cyclic patterns in the Mohilla Formation.
+Four orders of cyclicity below the sequence level were clearly identified:
+lithological cycles, facies cycles, exposure-to-exposure cycles and water body stratification cycles. Deconvolution of these factors results in a complex of periodic and aperiodic frequencies that could be attributed to different control mechanisms. The lithological and water body stratification cycles appear to have been controlled by climatic mechanisms, possibly orbitally tuned, governing runoff into the basin and evaporation from it. These climatic fluctuations resulted in unstable salinity of the upper water body, thus disrupting the carbonate factory while, in short term events introduced shales into the basins. As these fluctuations were local manifestations of global changes, they apparently reflect coeval events manifesting in the entire region.
+Facies - and exposure-to-exposure cycles were affected also by relative sea level and tectonic elements which governed the availability of water through the marine inlet as well as water depth. These changes dictate the rate of replenishment of evaporated water, the ratio between govern salinity.
 
 ### Used for
 (none)
@@ -1541,55 +1629,15 @@ This repository contains sample human MRI data and trained neural networks for g
 
 ---
 
-## Between Environment and  Demography: The Waste Crisis  and the Loss of Open Spaces
+## Quantifying Salt Crystallization Impact on Evaporation Dynamics from Porous Surfaces
 
 - **Website:** N/A
-- **DOI:** 10.5281/zenodo.14568464
+- **DOI:** 10.5281/zenodo.12545536
 - **Status:** Unknown
-- **Last updated:** 2025-03-17T13:08:51.234008+00:00
+- **Last updated:** 2024-11-06T08:03:45.967208+00:00
 
 ### Description
-(none)
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Application of the Momentary fourier Transform to the SPECAN SAR Processing
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.36488
-- **Status:** Unknown
-- **Last updated:** 2024-08-04T05:16:57.125827+00:00
-
-### Description
-Publication in the conference proceedings of EUSIPCO, Rhodes, Greece, 1998
+The file contains cumulative evaporative mass losses during evaporation from sand columns saturated with 10%, 15%, and 20% NaCl solutions (mass basis).
 
 ### Used for
 (none)
@@ -1673,23 +1721,18 @@ Global model estimates from the bacterial interactions heuristic model:
 
 ---
 
-## Soil bacterial diversity and abundance prediction
+## Online Signature Verification System Using Convolution Neural Network and DL
 
 - **Website:** N/A
-- **DOI:** 10.5281/zenodo.17247164
+- **DOI:** 10.5281/zenodo.16668957
 - **Status:** Unknown
-- **Last updated:** 2025-10-02T08:58:58.734716+00:00
+- **Last updated:** 2025-08-01T05:03:20.658025+00:00
 
 ### Description
-Content
-This repository contains data from the publication entitled "Soil bacterial diversity mediated by microscale aqueous-phase processes across biomes" (Bickel and Or, 2020; https://doi.org/10.1038/s41467-019-13966-w). The netCDF file contains maps of predicted bacterial diversity and abundance, as well as the variables used in the heuristic model (HM) from Bickel and Or (2020):
-D0 = Richness (counts)D1 = Shannon index (base e)muT = Temperature dependency of maintenance rate (Schoolfield) (-)wc = Climatic water content (CWC) (m3 m-3)por = Porosity (m3 m-3)L = Soil unit length (m)cd = Cell density (cells m-3)dx = Soil textural length (m)
- 
-Citation
-Bickel, S., Or, D. Soil bacterial diversity mediated by microscale aqueous-phase processes across biomes. Nat Commun 11, 116 (2020). https://doi.org/10.1038/s41467-019-13966-w
+Signature verification is an important biometric authentication technique that is widely applied in identification verification, banking and legal systems. Traditional methods often depend on manual inspection or rule-based algorithms, which suffer from impurities and disabilities. The project proposes a firm nervous network (CNN)-based signature verification system to accurately differentiate between real and forged signatures using deep learning techniques. The system contains major stages including data collection, preprosying, CNN-based feature extraction and classification. It is evaluated by using publicly available datasets such as cedar, GPD and MCYT -75. Performance is measured using matrix such as accuracy, accurate, recall, similar error rate (EER), and ROC curve analysis. Experimental results indicate that CNN models effectively learn signature patterns and suit the real-world variations, which improve traditional techniques such as SVMs, HMMs and handicraft facilities methods. While the system improves accuracy and automation, there are challenges such as computational complexity, efficient forgery and intra-class variability. Future improvement aims to increase safety and scalability through blockchain integration, online verification, multimodal biometric fusion and hybrid deep learning models. Overall, the proposed system provides a sharp, accurate and reliable solution to detect safe certification and fraud in various fields.
 
 ### Used for
-(none)
+- safety
 
 ### Input formats
 (none)
@@ -1701,7 +1744,7 @@ Bickel, S., Or, D. Soil bacterial diversity mediated by microscale aqueous-phase
 (none)
 
 ### Properties verified
-(none)
+- safety
 
 ### Techniques
 (none)
@@ -1733,6 +1776,51 @@ Methods: We fully sequenced 25 genes previously identified in GWASs of PD, in a 
 Results: We found an association between rare heterozygous nonsynonymous variants in BST1 and iRBD (p=0.0003 at coverage >50X and 0.0004 at >30X), mainly driven by three nonsynonymous variants (p.V85M, p.I101V and p.V272M) found in 22 (1.2%) controls vs. two (0.2%) patients. All three variants seem to be loss-of-function variants with a potential effect on the protein structure and stability. Rare non-coding heterozygous variants in LAMP3 were also associated with iRBD (p=0.0006 at >30X). We found no association between rare heterozygous variants in the rest of genes and iRBD. Several carriers of biallelic variants were identified, yet there was no overrepresentation in iRBD.
 
 Conclusion: Our results suggest that rare coding variants in BST1 and rare non-coding variants in LAMP3 are associated with iRBD. Additional studies are required to replicate these results and examine whether loss-of-function of BST1 could be a therapeutic target.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## Soil bacterial diversity and abundance prediction
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.17247164
+- **Status:** Unknown
+- **Last updated:** 2025-10-02T08:58:58.734716+00:00
+
+### Description
+Content
+This repository contains data from the publication entitled "Soil bacterial diversity mediated by microscale aqueous-phase processes across biomes" (Bickel and Or, 2020; https://doi.org/10.1038/s41467-019-13966-w). The netCDF file contains maps of predicted bacterial diversity and abundance, as well as the variables used in the heuristic model (HM) from Bickel and Or (2020):
+D0 = Richness (counts)D1 = Shannon index (base e)muT = Temperature dependency of maintenance rate (Schoolfield) (-)wc = Climatic water content (CWC) (m3 m-3)por = Porosity (m3 m-3)L = Soil unit length (m)cd = Cell density (cells m-3)dx = Soil textural length (m)
+ 
+Citation
+Bickel, S., Or, D. Soil bacterial diversity mediated by microscale aqueous-phase processes across biomes. Nat Commun 11, 116 (2020). https://doi.org/10.1038/s41467-019-13966-w
 
 ### Used for
 (none)
@@ -1797,94 +1885,6 @@ References
 
 ### Properties verified
 (none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Sedimentary configuration and Cyclicity in The Late Triassic Mohilla formation, Southern Israel
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.15656179
-- **Status:** Unknown
-- **Last updated:** 2025-06-13T10:11:27.131154+00:00
-
-### Description
-The Mohilla Formation of Carnian age (Late Triassic)  formed in the course of a long-term climatic transition from humid to arid, and coincided with relative sea level fall and reflooding. It was investigated in five outcrop sections at Ramon, and in seven boreholes across southern Israel.
-Material was investigated macroscopically in the field, as well as by optical and cathodoluminescence petrography in all sections. The carbonate fraction was analyzed for carbon and oxygen stable isotopes analysis. Grain size analysis of siliciclastics was on the shale lithology.
-The succession at Makhtesh Ramon consists of a pre-evaporite carbonate member, a main evaporite member, and a post-evaporite carbonate member , a subdivision that could be applied to all the studied sections. It is spatially quite variable, and six facies belts were identified:  mud flats, evaporite lagoons (dominating the Ramon outcrop), proximal shoals, evaporitic seaways, distal shoals and reef-like carbonate buildups. A facies model based primarily on the carbonate phases but including the evaporites and siliciclastics was constructed to track lateral changes at various scales. The morphology of the facies belts was attributed to early Mesozoic block faulting which generated a basin-and barrier paleogeography/paleobathymetry that controlled sedimentary patterns in the course of sea level rise and fall under episodes of emergence vs. drowning, restriction vs. opening of seaways.
-The Negev sections studied represent proximal shoals and evaporite lagoons of two localized sedimentary basins, the Ramon and Kurnub basins. Lateral and vertical types of facies changes were used to track the vertical/temporal evolution of the succession in both basins, and their subdivision into systems tracts; these included the initial regressive phase, a transgressive phase and a final regressive phase. Bounding surfaces of these systems tracts were used independently of the lithostratigraphy, and in the absence of reliable biostratigraphic constraints, to extend correlation into northern Israel and to the Arabian platform to equivalent sequences Tr60 and Tr70 of the Arabian Plate sequence stratigraphy framework,.
-Chemostratigraphic correlation was possible within the transgressive phase using stable isotopes of carbon, in the evaporite lagoon localities. This correlation shows that regional phases of water body stratification occurred in both basins that were likely to be connected to events of climate change.
-Data from this study and from archives (e.g. wirelogs) were used to discern cyclic patterns in the Mohilla Formation.
-Four orders of cyclicity below the sequence level were clearly identified:
-lithological cycles, facies cycles, exposure-to-exposure cycles and water body stratification cycles. Deconvolution of these factors results in a complex of periodic and aperiodic frequencies that could be attributed to different control mechanisms. The lithological and water body stratification cycles appear to have been controlled by climatic mechanisms, possibly orbitally tuned, governing runoff into the basin and evaporation from it. These climatic fluctuations resulted in unstable salinity of the upper water body, thus disrupting the carbonate factory while, in short term events introduced shales into the basins. As these fluctuations were local manifestations of global changes, they apparently reflect coeval events manifesting in the entire region.
-Facies - and exposure-to-exposure cycles were affected also by relative sea level and tectonic elements which governed the availability of water through the marine inlet as well as water depth. These changes dictate the rate of replenishment of evaporated water, the ratio between govern salinity.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Online Signature Verification System Using Convolution Neural Network and DL
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.16668957
-- **Status:** Unknown
-- **Last updated:** 2025-08-01T05:03:20.658025+00:00
-
-### Description
-Signature verification is an important biometric authentication technique that is widely applied in identification verification, banking and legal systems. Traditional methods often depend on manual inspection or rule-based algorithms, which suffer from impurities and disabilities. The project proposes a firm nervous network (CNN)-based signature verification system to accurately differentiate between real and forged signatures using deep learning techniques. The system contains major stages including data collection, preprosying, CNN-based feature extraction and classification. It is evaluated by using publicly available datasets such as cedar, GPD and MCYT -75. Performance is measured using matrix such as accuracy, accurate, recall, similar error rate (EER), and ROC curve analysis. Experimental results indicate that CNN models effectively learn signature patterns and suit the real-world variations, which improve traditional techniques such as SVMs, HMMs and handicraft facilities methods. While the system improves accuracy and automation, there are challenges such as computational complexity, efficient forgery and intra-class variability. Future improvement aims to increase safety and scalability through blockchain integration, online verification, multimodal biometric fusion and hybrid deep learning models. Overall, the proposed system provides a sharp, accurate and reliable solution to detect safe certification and fraud in various fields.
-
-### Used for
-- safety
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-- safety
 
 ### Techniques
 (none)
@@ -1981,12 +1981,12 @@ The cullin 3 mutant that causes human familial hyperkalemic hypertension increas
 
 ---
 
-## Proverbs of Brittany
+## cathair ghriobháin
 
 - **Website:** N/A
-- **DOI:** 10.2307/30069834
+- **DOI:** 10.2307/30057856
 - **Status:** Unknown
-- **Last updated:** 2024-08-01T11:07:24.961396+00:00
+- **Last updated:** 2024-07-26T03:06:51.059418+00:00
 
 ### Description
 n/a
@@ -2021,12 +2021,12 @@ n/a
 
 ---
 
-## cathair ghriobháin
+## Proverbs of Brittany
 
 - **Website:** N/A
-- **DOI:** 10.2307/30057856
+- **DOI:** 10.2307/30069834
 - **Status:** Unknown
-- **Last updated:** 2024-07-26T03:06:51.059418+00:00
+- **Last updated:** 2024-08-01T11:07:24.961396+00:00
 
 ### Description
 n/a
@@ -2101,27 +2101,27 @@ n/a
 
 ---
 
-## Application of Universal Transmitter (PR) Instrument in Industry for System Reliability
+## DeepMIP
 
 - **Website:** N/A
-- **DOI:** 10.5281/zenodo.5606496
+- **DOI:** 10.5281/zenodo.6982973
 - **Status:** Unknown
-- **Last updated:** 2024-07-17T16:42:46.219076+00:00
+- **Last updated:** 2022-08-15T02:27:01.428268+00:00
 
 ### Description
-Today, a variety of electronic instrumentation converters are widely used in industry that convert different units into each other in the field of instrumentation. Due to the fact that converters or old converters do not respond to modern systems after many years and are constantly associated with the problem of device disconnection, in this sensitive situation, the use of universal or PR transmitters was used to ensure system reliability. Certainly, the definite problem of the electronic converter device is completely solved, and in different places, the contacts of this device, which is extremely accurate and fast, can be used to ensure the reliability of the system.
+Code for DeepMIP and MiniMIP algorithms.
 
 ### Used for
 (none)
 
 ### Input formats
-(none)
+- ONNX
 
 ### Supported languages
-(none)
+- Python
 
 ### Supported inputs
-(none)
+- ONNX
 
 ### Properties verified
 (none)
@@ -2243,6 +2243,46 @@ This zip file contains all the pure data patches that were used to sonify data c
 
 ---
 
+## Cad do cham srón Firín?
+
+- **Website:** N/A
+- **DOI:** 10.2307/30057855
+- **Status:** Unknown
+- **Last updated:** 2024-07-25T16:49:19.114275+00:00
+
+### Description
+n/a
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
 ## Uppsala O. Nova 588, Qazwini or Hamadani, Ajaib
 
 - **Website:** N/A
@@ -2285,55 +2325,15 @@ Uppsala O. Nova 588. Author: Qazwini or Hamadani. Title: Ajaib
 
 ---
 
-## Cad do cham srón Firín?
+## Application of Universal Transmitter (PR) Instrument in Industry for System Reliability
 
 - **Website:** N/A
-- **DOI:** 10.2307/30057855
+- **DOI:** 10.5281/zenodo.5606496
 - **Status:** Unknown
-- **Last updated:** 2024-07-25T16:49:19.114275+00:00
+- **Last updated:** 2024-07-17T16:42:46.219076+00:00
 
 ### Description
-n/a
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## DeepMIP
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.6982973
-- **Status:** Unknown
-- **Last updated:** 2022-08-15T02:27:01.428268+00:00
-
-### Description
-Code for DeepMIP and MiniMIP algorithms.
+Today, a variety of electronic instrumentation converters are widely used in industry that convert different units into each other in the field of instrumentation. Due to the fact that converters or old converters do not respond to modern systems after many years and are constantly associated with the problem of device disconnection, in this sensitive situation, the use of universal or PR transmitters was used to ensure system reliability. Certainly, the definite problem of the electronic converter device is completely solved, and in different places, the contacts of this device, which is extremely accurate and fast, can be used to ensure the reliability of the system.
 
 ### Used for
 (none)
@@ -2493,46 +2493,6 @@ Fadugba, ­O. I., Sahakian, V. J., Diego Melgar, D., Rodgers, A. & Shimony, R. (
 
 ---
 
-## Performance Enhancement of the Refrigeration System by Adding Capacitor and Replacing Refrigerant- Experimental Study
-
-- **Website:** N/A
-- **DOI:** 10.35940/ijeat.B2107.0211322
-- **Status:** Unknown
-- **Last updated:** 2024-07-11T21:42:07.257761+00:00
-
-### Description
-Abstract: Manufacturing process and performance analysis of a non-frost refrigeration system are presented in this paper. Main objectives of this research were to suggest better refrigerant as well as propose a technique for further reduction of the power consumption of the system. Performance of the refrigeration system was evaluated for Tetra-fluoro-ethane and Isobutene refrigerant. From the experiment, it is found that, coefficient of performance of the system with Isobutene is better than the coefficient of performance with Tetra-fluoro-ethane. Not only that, Tetra-fluoro-ethane is higher global warming refrigerant than Isobutene. In addition, in this paper, it is shown that, if capacitor is added to the electric circuit then power consumption of the system is dramatically decreased. To reduce the power consumption of the system, capacitors of different micro-farad were added and optimum one was selected through experiment. Maximum coefficient of performance was found for Isobutene with 10μF capacitor. In case of Isobutene, 47.736% energy was saved. Hence, it is proposed to add a capacitor to the circuit and use Isobutene rather than Tetra-fluoro-ethane as refrigerant for better performance of the system.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
 ## A 31-Year Bibliometric Review of Team Effectiveness Research: Evolution, Trends, and Future Directions (DATA).
 
 - **Website:** N/A
@@ -2565,7 +2525,9 @@ License and Citation:
 The data are distributed under the CC BY license. Please cite any use of this dataset using the following format:Barrios Fleitas, Y., Marcella A.M.G., Eysink, T.H., & Rensink , A. (2025). A 31-Year Bibliometric Review of Team Effectiveness Research: Evolution, Trends, and Future Directions. ZENODO, https://doi.org/10.5281/zenodo.12082529
 
 ### Used for
-(none)
+- security
+- termination
+- safety
 
 ### Input formats
 (none)
@@ -2577,53 +2539,15 @@ The data are distributed under the CC BY license. Please cite any use of this da
 (none)
 
 ### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## User Identification Using HMM And ANN
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.7890750
-- **Status:** Unknown
-- **Last updated:** 2024-07-12T04:33:11.002754+00:00
-
-### Description
-The handwriting of a person is an important biometric attribute of a human being which can be used to authenticate human identity. A number of biometric techniques have been proposed for personal identification in the past. Handwriting by an authorized person is considered to be the “seal of approval” and remains the most preferred means of authentication. Handwritten recognition has been an active and challenging problem. Most of the traditional methods have two challenges, due to the large variations of written text and the dependency relationship between letters. First, in real applications, words may be written cursively, so it is hard to identify the words automatically. Even if the words are neat, different people may write the same words in different styles. Since there are large shape variations in human handwriting, recognition accuracy of handwritten words is very difficult. The method presented in this paper consists of image prepossessing, geometric feature extraction, neural network training with extracted features and verification. A verification stage includes applying the extracted features of test handwriting to a neural network which will classify it as a genuine or forged. To recognize the handwritten words, the proposed work combines Artificial Neural Network (ANN) and Hidden Markov Model (HMM).
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
+- security
+- termination
+- safety
 
 ### Techniques
 - neural network verification techniques
 
 ### External tools
-(none)
+- SPIN
 
 ### Examples
 (none)
@@ -2714,15 +2638,15 @@ The increasing reliance on handwritten signatures for personal and legal identif
 
 ---
 
-## On incompressible multidimensional networks
+## User Identification Using HMM And ANN
 
 - **Website:** N/A
-- **DOI:** 10.5281/zenodo.3549870
+- **DOI:** 10.5281/zenodo.7890750
 - **Status:** Unknown
-- **Last updated:** 2024-07-22T16:03:24.744361+00:00
+- **Last updated:** 2024-07-12T04:33:11.002754+00:00
 
 ### Description
-This work presents a theoretical investigation of incompressible multidimensional networks defined by a generalized graph representation. In particular, we study the incompressibility (i.e., algorithmic randomness) of snapshot-dynamic networks and multiplex networks in comparison to the incompressibility of more general forms of multidimensional networks, from which snapshot-dynamic networks or multiplex networks are particular cases. In addition, we study some of their network topological properties and discuss how these may be related to real-world complex networks. First, we show that incompressible snapshot-dynamic (or multiplex) networks carry an amount of algorithmic information that is linearly dominated by the size of the set of time instants (or layers). This contrasts with the algorithmic information carried by an incompressible general dynamic (or multilayer) network that is of the quadratic order of the size of the set of time instants (or layers). Furthermore, incompressible general multidimensional networks inherit most of the topological properties from their respective isomorphic graph. Hence, we show that these networks have very short diameter, high k-connectivity, and degrees of the order of half of the network size within a strong-asymptotically dominated standard deviation. Particularly, we show that incompressible general multidimensional networks have transtemporal (or crosslayer) edges. Thus, this property may not correspond to the underlying structure of many real-world networks that can be properly modeled by snapshot-like multidimensional networks.
+The handwriting of a person is an important biometric attribute of a human being which can be used to authenticate human identity. A number of biometric techniques have been proposed for personal identification in the past. Handwriting by an authorized person is considered to be the “seal of approval” and remains the most preferred means of authentication. Handwritten recognition has been an active and challenging problem. Most of the traditional methods have two challenges, due to the large variations of written text and the dependency relationship between letters. First, in real applications, words may be written cursively, so it is hard to identify the words automatically. Even if the words are neat, different people may write the same words in different styles. Since there are large shape variations in human handwriting, recognition accuracy of handwritten words is very difficult. The method presented in this paper consists of image prepossessing, geometric feature extraction, neural network training with extracted features and verification. A verification stage includes applying the extracted features of test handwriting to a neural network which will classify it as a genuine or forged. To recognize the handwritten words, the proposed work combines Artificial Neural Network (ANN) and Hidden Markov Model (HMM).
 
 ### Used for
 (none)
@@ -2740,7 +2664,7 @@ This work presents a theoretical investigation of incompressible multidimensiona
 (none)
 
 ### Techniques
-(none)
+- neural network verification techniques
 
 ### External tools
 (none)
@@ -2754,95 +2678,15 @@ This work presents a theoretical investigation of incompressible multidimensiona
 
 ---
 
-## ANTI FISH FERTILITY STEAL AND FISHER MAN PROBLEMS CONCEPT DESIGN
+## Performance Enhancement of the Refrigeration System by Adding Capacitor and Replacing Refrigerant- Experimental Study
 
 - **Website:** N/A
-- **DOI:** 10.5281/zenodo.322499
+- **DOI:** 10.35940/ijeat.B2107.0211322
 - **Status:** Unknown
-- **Last updated:** 2020-01-20T15:13:25.487602+00:00
+- **Last updated:** 2024-07-11T21:42:07.257761+00:00
 
 ### Description
-Now a days the most important problem of our nationwide and also our state is TAMILNADU FISHERMAN arrest by SRI LANKA government. This is actually considered like a national issue. I believe, this is actually happen due to cross over the Indian border and may be some nationality issues.Therefore to resolving this problem is our responsibility.Simply saying towards this systematical method to monitoring our ocean and also control the fishing and improve the fish fertility. Therefore tobring the better solution for this problems through this concept design.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## folio 319 verso [BL Or. 324] ديوان موبد
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.7547646
-- **Status:** Unknown
-- **Last updated:** 2024-07-12T19:33:18.290877+00:00
-
-### Description
-folio 319 verso [BL Or. 324]  ديوان موبد
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## folio 319 recto [BL Or. 324] ديوان موبد
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.7547682
-- **Status:** Unknown
-- **Last updated:** 2024-07-12T19:33:14.779690+00:00
-
-### Description
-folio 319 recto [BL Or. 324]  ديوان موبد
+Abstract: Manufacturing process and performance analysis of a non-frost refrigeration system are presented in this paper. Main objectives of this research were to suggest better refrigerant as well as propose a technique for further reduction of the power consumption of the system. Performance of the refrigeration system was evaluated for Tetra-fluoro-ethane and Isobutene refrigerant. From the experiment, it is found that, coefficient of performance of the system with Isobutene is better than the coefficient of performance with Tetra-fluoro-ethane. Not only that, Tetra-fluoro-ethane is higher global warming refrigerant than Isobutene. In addition, in this paper, it is shown that, if capacitor is added to the electric circuit then power consumption of the system is dramatically decreased. To reduce the power consumption of the system, capacitors of different micro-farad were added and optimum one was selected through experiment. Maximum coefficient of performance was found for Isobutene with 10μF capacitor. In case of Isobutene, 47.736% energy was saved. Hence, it is proposed to add a capacitor to the circuit and use Isobutene rather than Tetra-fluoro-ethane as refrigerant for better performance of the system.
 
 ### Used for
 (none)
@@ -2917,134 +2761,6 @@ AI-based identity verification systems are now addressing this challenge, enabli
 
 ---
 
-## frontispiece [BL Or. 324] ديوان موبد
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.7545617
-- **Status:** Unknown
-- **Last updated:** 2024-07-12T19:45:22.242522+00:00
-
-### Description
-frontispiece [BL Or. 324]  ديوان موبد
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Dataset of "A framework for quantifying hydrologic effects of soil structure across scales"
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.4741920
-- **Status:** Unknown
-- **Last updated:** 2021-05-07T13:48:09.456503+00:00
-
-### Description
-Dataset Supplementary Data.xlsx contains data used to construct Fig. 2 and Fig. S1 of Bonetti et al., 2021 (A framework for quantifying hydrologic effects of soil structure across scales). These include:
-
-- 136 measurements of %clay, %sand, texture based (K0) and structure corrected (Ks) soil saturated hydraulic conductivity from Weynants et al., VZJ (2009).
-
-- 976 measurements of %sand, texture based (K0) and structure corrected (Ks) soil saturated hydraulic conductivity from the SWIG database (Rahmati et al., ESSD, 2018).
-
-- Soil saturated hydraulic conductivity (Ks) measurements as a function of vegetation biomass (B): 117 xeric sites from Thompson et al., JGR Biogeosciences (2010) and 7 measurements from from a rainfall simulator in Sardinia (Wilson, 2017)
-
-- Soil saturated hydraulic conductivity (Ks) measurements as a function of leaf area index (LAI): 15 measurements from Niemeyer et al., VZJ (2014).
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Complete List of Variants - (Machine learning and burden analyses highlights novel genes in Parkinson's Disease)
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.18285357
-- **Status:** Unknown
-- **Last updated:** 2026-01-18T01:34:12.978844+00:00
-
-### Description
-(none)
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
 ## Performance Analysis of Deep Learning Approaches for Offline Signature Verification
 
 - **Website:** N/A
@@ -3085,140 +2801,15 @@ Abstract: Signature verification plays a significant role in many biometric auth
 
 ---
 
-## Signature Verification Using Convolutional Neural Network
+## On incompressible multidimensional networks
 
 - **Website:** N/A
-- **DOI:** 10.5281/zenodo.12737190
+- **DOI:** 10.5281/zenodo.3549870
 - **Status:** Unknown
-- **Last updated:** 2024-07-13T11:42:42.467369+00:00
+- **Last updated:** 2024-07-22T16:03:24.744361+00:00
 
 ### Description
-Signatures serve as a prevalent means to authenticate individuals, yet a reliable method for accurately certifying signature authenticity remains a pressing need. The solution proposed in this paper aims to assist individuals in discerning signatures to determine their genuineness or potential forgery. Our system endeavours to streamline the signature verification process by employing Convolutional Neural Networks (CNNs). The model is built upon a pre-trained CNN, specifically the VGG-19 architecture.  We assessed the performance of our model using well-established signature datasets, comprising a diverse set of authentic signatures obtained from ICDAR [3], CEDAR and Kaggle. The achieved accuracies were 100%, 88%, and 94.44%, respectively. Our analysis indicates that our proposed model excels in distinguishing signatures, especially when they deviate significantly from authentic signatures.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Dataset of global subsoil compaction susceptibility for different soil tillage systems
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.17144310
-- **Status:** Unknown
-- **Last updated:** 2025-09-22T06:06:51.773876+00:00
-
-### Description
-A thorough explanation of the subsurface compaction susceptibility index (SCSI) computations is given by Keller and Or (2022). The average tractor size at the national level, which was determined using (i) global tractor density data, (ii) a mechanization-level index, and (iii) tractor power as a function of farm size, served as the basis for estimates of soil stress. The method yields representative estimates of subsurface stresses that are similar to those brought on by modern combine harvesters. Based on soil texture and climate-averaged water content, the SCSI was determined by dividing the representative soil strength with the typical machinery-induced soil stress for a depth of 0.5 m.We used a global gridded data set that classified six distinct tillage systems in order to compute zonal statistics of tillage and no-till zones (Porwollik et al., 2019). The classes pertaining to conservation ('Reduced', 'Conservation Agriculture'), conventional ('Conventional annual', 'Rotational'), and traditional ('Traditional annual', 'Traditional rotational') tillage techniques were combined to simplify the classification. 
-This dataset is provided as a NetCDF file containing:
-
-the global SCSI values for arable land
-masks for three tillage systems used for calculating the zonal statistics
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## HORNER'S SYNDROME IN DOGS – A REVIEW
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.14278676
-- **Status:** Unknown
-- **Last updated:** 2024-12-04T20:16:13.613710+00:00
-
-### Description
-Horner's syndrome is characterized by the symptoms of miosis, anisocoria, ptosis, enophthalmos and protrusion of the third eyelid as a result of an interruption in the sympathetic nervous system extending from the hypothalamus of the brain to the eye. It has been identified in almost every mammal, including humans. The sympathetic nervous system consists of 3 main parts and these are the central, preganglionic and postgan-glionic neurons. In order to find the interruption on this system, diagnosis and differential diagnosis must be made and the underlying ethiology of the disease must be found. For this, an accurate examination and lesion localization is required. Topical application of cocaine to the eyes is considered the gold standard in the phar-macological method of lesion localization. Although there are many underlying etiologies, idiopathic Horner's syndrome in dogs is more common than other etiologies. Apart from the pharmacological methods, radiology, CT and MRI imaging techniques are also common tools used to determine the ethiology
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## The anthelmintic effects of probiotics against Giardia intestinalis infection: A narrative review
-
-- **Website:** N/A
-- **DOI:** 10.12692/ijb/24.5.161-171
-- **Status:** Unknown
-- **Last updated:** 2025-09-21T05:09:35.890932+00:00
-
-### Description
-Giardia intestinalis, also known as Giardia lamblia or Giardia duodenale, is a parasite causing giardiasis, a diarrheal disease, infecting over 1 million people annually. It spreads through contaminated water or food, primarily via fecal-oral transmission. Diagnosis relies on stool examination, and treatment involves antibiotics like Metronidazole or Nitazoxanide. However, these medications may induce dangerous side effects. Probiotics, beneficial microbes with health benefits, offer an alternative approach to treating giardiasis, showing promising results in recent studies. A narrative review was employed for the study. The PRISMA method was used as an assessment tool, whereas the PICO tool was used to answer questions for this review. Investigating probiotics’ potential to combat Giardia intestinalis infection reveals promising strategies for addressing parasitic diseases through symbiotic approaches. Understanding the mechanisms behind probiotics’ anthelmintic effects is crucial for establishing their protective role in the host. This involves colonization and recovery of damaged intestinal mucosa, exclusion of pathogens, bacteriocin production, and modification of enzymatic activities, which act synergistically to regulate the normal function of tissues. The exploration of probiotics as a potential strategy for combating Giardia intestinalis infection has revealed promising anthelmintic effects with significant implications for preventive and therapeutic approaches to managing this prevalent gastrointestinal parasite.
-published by the  International Journal of Biosciences | IJB
+This work presents a theoretical investigation of incompressible multidimensional networks defined by a generalized graph representation. In particular, we study the incompressibility (i.e., algorithmic randomness) of snapshot-dynamic networks and multiplex networks in comparison to the incompressibility of more general forms of multidimensional networks, from which snapshot-dynamic networks or multiplex networks are particular cases. In addition, we study some of their network topological properties and discuss how these may be related to real-world complex networks. First, we show that incompressible snapshot-dynamic (or multiplex) networks carry an amount of algorithmic information that is linearly dominated by the size of the set of time instants (or layers). This contrasts with the algorithmic information carried by an incompressible general dynamic (or multilayer) network that is of the quadratic order of the size of the set of time instants (or layers). Furthermore, incompressible general multidimensional networks inherit most of the topological properties from their respective isomorphic graph. Hence, we show that these networks have very short diameter, high k-connectivity, and degrees of the order of half of the network size within a strong-asymptotically dominated standard deviation. Particularly, we show that incompressible general multidimensional networks have transtemporal (or crosslayer) edges. Thus, this property may not correspond to the underlying structure of many real-world networks that can be properly modeled by snapshot-like multidimensional networks.
 
 ### Used for
 (none)
@@ -3379,6 +2970,1059 @@ Supplementary material to DESI's publication : The rate of extreme coronal line 
 
 ### Description
 This study investigates the impact of weed interference periods on the growth and yield of cotton, emphasizing the critical weed control period (CPWC) for effective management strategies. Conducted over two growing seasons, the experiment utilized three cotton varieties (CB-15, CB-hybrid-1, and Rupali-1) under varying weed interference durations. Treatments included season-long weed-free conditions and periods of weed interference starting at different growth stages. Results indicated that all varieties exhibited the highest seed cotton yield in continuous weed-free conditions, with Rupali-1 achieving optimal yield when maintained weed-free up to 60 days after sowing (DAS). Total dry weed weight increased with prolonged interference, adversely affecting cotton growth and height. Conversely, longer weed-free periods led to significant increases in above-ground biomass and overall plant height. The findings demonstrate that effective weed management, particularly during the early growth stages, is crucial for maximizing cotton yield. The CPWC was identified as essential for optimizing herbicide use and implementing alternative weed management strategies. The study concludes that keeping the cotton field weed-free up to 60 DAS was found necessary to get highest yield which is similar to season long weed-free condition. Removing weeds after 60 DAS brings no advantage in terms of cotton yield.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## frontispiece [BL Or. 324] ديوان موبد
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.7545617
+- **Status:** Unknown
+- **Last updated:** 2024-07-12T19:45:22.242522+00:00
+
+### Description
+frontispiece [BL Or. 324]  ديوان موبد
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## Dataset of "A framework for quantifying hydrologic effects of soil structure across scales"
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.4741920
+- **Status:** Unknown
+- **Last updated:** 2021-05-07T13:48:09.456503+00:00
+
+### Description
+Dataset Supplementary Data.xlsx contains data used to construct Fig. 2 and Fig. S1 of Bonetti et al., 2021 (A framework for quantifying hydrologic effects of soil structure across scales). These include:
+
+- 136 measurements of %clay, %sand, texture based (K0) and structure corrected (Ks) soil saturated hydraulic conductivity from Weynants et al., VZJ (2009).
+
+- 976 measurements of %sand, texture based (K0) and structure corrected (Ks) soil saturated hydraulic conductivity from the SWIG database (Rahmati et al., ESSD, 2018).
+
+- Soil saturated hydraulic conductivity (Ks) measurements as a function of vegetation biomass (B): 117 xeric sites from Thompson et al., JGR Biogeosciences (2010) and 7 measurements from from a rainfall simulator in Sardinia (Wilson, 2017)
+
+- Soil saturated hydraulic conductivity (Ks) measurements as a function of leaf area index (LAI): 15 measurements from Niemeyer et al., VZJ (2014).
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## Complete List of Variants - (Machine learning and burden analyses highlights novel genes in Parkinson's Disease)
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.18285357
+- **Status:** Unknown
+- **Last updated:** 2026-01-18T01:34:12.978844+00:00
+
+### Description
+(none)
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## Signature Verification Using Convolutional Neural Network
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.12737190
+- **Status:** Unknown
+- **Last updated:** 2024-07-13T11:42:42.467369+00:00
+
+### Description
+Signatures serve as a prevalent means to authenticate individuals, yet a reliable method for accurately certifying signature authenticity remains a pressing need. The solution proposed in this paper aims to assist individuals in discerning signatures to determine their genuineness or potential forgery. Our system endeavours to streamline the signature verification process by employing Convolutional Neural Networks (CNNs). The model is built upon a pre-trained CNN, specifically the VGG-19 architecture.  We assessed the performance of our model using well-established signature datasets, comprising a diverse set of authentic signatures obtained from ICDAR [3], CEDAR and Kaggle. The achieved accuracies were 100%, 88%, and 94.44%, respectively. Our analysis indicates that our proposed model excels in distinguishing signatures, especially when they deviate significantly from authentic signatures.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## ANTI FISH FERTILITY STEAL AND FISHER MAN PROBLEMS CONCEPT DESIGN
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.322499
+- **Status:** Unknown
+- **Last updated:** 2020-01-20T15:13:25.487602+00:00
+
+### Description
+Now a days the most important problem of our nationwide and also our state is TAMILNADU FISHERMAN arrest by SRI LANKA government. This is actually considered like a national issue. I believe, this is actually happen due to cross over the Indian border and may be some nationality issues.Therefore to resolving this problem is our responsibility.Simply saying towards this systematical method to monitoring our ocean and also control the fishing and improve the fish fertility. Therefore tobring the better solution for this problems through this concept design.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## folio 319 verso [BL Or. 324] ديوان موبد
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.7547646
+- **Status:** Unknown
+- **Last updated:** 2024-07-12T19:33:18.290877+00:00
+
+### Description
+folio 319 verso [BL Or. 324]  ديوان موبد
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## folio 319 recto [BL Or. 324] ديوان موبد
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.7547682
+- **Status:** Unknown
+- **Last updated:** 2024-07-12T19:33:14.779690+00:00
+
+### Description
+folio 319 recto [BL Or. 324]  ديوان موبد
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## PATTERN RECOGNITION USING CONTEXTDEPENDENT MEMORY MODEL (CDMM) IN MULTIMODAL AUTHENTICATION SYSTEM
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.15691052
+- **Status:** Unknown
+- **Last updated:** 2025-06-18T14:17:28.104536+00:00
+
+### Description
+Pattern recognition is one of the prime concepts in current technologies in both private and public sectors.The analysis and recognition of two or more patterns is a complex task due to several factors. Theconsideration of two or more patterns requires huge space for keeping the storage media as well ascomputational aspect. Vector logic gives very good strategy for recognition of patterns. This paperproposes pattern recognition in multimodal authentication system with the use of vector logic and makesthe computation model hard and less error rate. Using PCA two to three biometric patterns will be fusionand then various key sizes will be extracted using LU factorization approach. The selected keys will becombined using vector logic, which introduces a memory model often called Context Dependent MemoryModel (CDMM) as computational model in multimodal authentication system that gives very accurate andvery effective outcome for authentication as well as verification. In the verification step, Mean SquareError (MSE) and Normalized Correlation (NC) as metrics to minimize the error rate for the proposedmodel and the performance analysis will be presented.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## Dataset of global subsoil compaction susceptibility for different soil tillage systems
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.17144310
+- **Status:** Unknown
+- **Last updated:** 2025-09-22T06:06:51.773876+00:00
+
+### Description
+A thorough explanation of the subsurface compaction susceptibility index (SCSI) computations is given by Keller and Or (2022). The average tractor size at the national level, which was determined using (i) global tractor density data, (ii) a mechanization-level index, and (iii) tractor power as a function of farm size, served as the basis for estimates of soil stress. The method yields representative estimates of subsurface stresses that are similar to those brought on by modern combine harvesters. Based on soil texture and climate-averaged water content, the SCSI was determined by dividing the representative soil strength with the typical machinery-induced soil stress for a depth of 0.5 m.We used a global gridded data set that classified six distinct tillage systems in order to compute zonal statistics of tillage and no-till zones (Porwollik et al., 2019). The classes pertaining to conservation ('Reduced', 'Conservation Agriculture'), conventional ('Conventional annual', 'Rotational'), and traditional ('Traditional annual', 'Traditional rotational') tillage techniques were combined to simplify the classification. 
+This dataset is provided as a NetCDF file containing:
+
+the global SCSI values for arable land
+masks for three tillage systems used for calculating the zonal statistics
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## HORNER'S SYNDROME IN DOGS – A REVIEW
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.14278676
+- **Status:** Unknown
+- **Last updated:** 2024-12-04T20:16:13.613710+00:00
+
+### Description
+Horner's syndrome is characterized by the symptoms of miosis, anisocoria, ptosis, enophthalmos and protrusion of the third eyelid as a result of an interruption in the sympathetic nervous system extending from the hypothalamus of the brain to the eye. It has been identified in almost every mammal, including humans. The sympathetic nervous system consists of 3 main parts and these are the central, preganglionic and postgan-glionic neurons. In order to find the interruption on this system, diagnosis and differential diagnosis must be made and the underlying ethiology of the disease must be found. For this, an accurate examination and lesion localization is required. Topical application of cocaine to the eyes is considered the gold standard in the phar-macological method of lesion localization. Although there are many underlying etiologies, idiopathic Horner's syndrome in dogs is more common than other etiologies. Apart from the pharmacological methods, radiology, CT and MRI imaging techniques are also common tools used to determine the ethiology
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## Data and statistical code for "Reconciling biodiversity with timber production and revenue via an intensive forest management experiment"
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.5018478
+- **Status:** Unknown
+- **Last updated:** 2025-04-30T07:03:46.164008+00:00
+
+### Description
+Abstract
+
+Understanding how land-management intensification shapes the relationships between biodiversity, yield and economic benefit is critical for managing natural resources. Yet, manipulative experiments that test how herbicides affect these relationships are scarce, particularly in forest ecosystems where considerable time lags exist between harvest revenue and initial investments. We assessed these relationships by combining 7 years of biodiversity surveys (>800 taxa) and forecasts of timber yield and economic return from a replicated, large-scale experiment that manipulated herbicide application intensity in operational timber plantations. Herbicides reduced species richness across trophic groups (-18%), but responses by higher-level trophic groups were more variable (0–38% reduction) than plant responses (-40%). Financial discounting, a conventional economic method to standardize past and future cashflows, strongly modified biodiversity-revenue relationships caused by management intensity. Despite a projected 28% timber yield gain with herbicides, biodiversity-revenue tradeoffs were muted when opportunity costs were high (i.e., economic discount rates ≥7%). Although herbicides can drive biodiversity-yield tradeoffs, under certain conditions, financial discounting provides opportunities to reconcile biodiversity conservation with revenue.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## BOLALAR IMMUN TIZIMINI MUSTAHKAMLASHDA ECHINATSEA PURPUREA O'SIMLIGINING O'RNI
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.14926106
+- **Status:** Unknown
+- **Last updated:** 2025-02-25T16:33:10.663859+00:00
+
+### Description
+Ushbu maqolada echinatsiya purpura o‘simligining bolalar immun tizimini mustahkamlashdagi o‘rni tahlil qilinadi. Xalq tabobatida ushbu o‘simlik keng qo‘llanilib, uning immunomodulyator xususiyatlari ilmiy jihatdan ham o‘rganilgan. Tadqiqot natijalariga ko‘ra, echinatsiya purpuraning muntazam iste’moli bolalarda infeksion kasalliklarga chalinish ehtimolini kamaytirishi aniqlangan. Shuningdek, maqolada echinatsiya purpuraning qo‘llash usullari va ehtiyot choralari muhokama qilinadi.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## KO'KRAK BEZI SARATONINING RIVOJLANISHIDA TIBBIY-BIOLOGIK VA IJTIMOIY-GIGIENIK XAVF OMILLARINING O'RNINI BAHOLASH
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.10394466
+- **Status:** Unknown
+- **Last updated:** 2024-07-07T19:18:23.650032+00:00
+
+### Description
+Normatova SH.A., Parpiyeva O.R.
+Central Asian Medical University 
+e.mail: o.r.parpiyeva@pf.fdu.uz
+ 
+Annotatsiya. So‘nggi yillarda turmush tarzi omillari, jumladan, parhez, tana vazni va jismoniy faollik ko‘krak bezi saratoni xavfining yuqori bo‘lishi bilan bog‘liq bo‘lishi mumkin bo‘lgan dalillar ortib bormoqda. Biroq, parhez omillarining ko‘krak bezi saratoni qaytalanishi va o‘limga ta’siri aniqlanmagan. Olib borilgan so‘nggi ilmiy tadqiqotlardan olingan ma’lumotlari shuni ko‘rsatadiki, qayta ishlanmagan don, sabzavot, meva, yong‘oq va zaytun moyini ko‘p iste’mol qilish, shuningdek, to‘yingan yog‘li kislotalar va qizil go‘shtni o‘rtacha yoki kam miqdorda iste’mol qilish bilan tavsiflangan sog‘lom ovqatlanish sxemasi ko‘krak bezi saratoni tashxisidan keyin umumiy omon qolishni yaxshilashi mumkin. Shu sababli, ko‘krak bezi saratoni bemorlarida ovqatlanish aralashuvi multimodal terapevtik yondashuvning ajralmas qismi sifatida qaralishi mumkin. 
+Kalit so‘zlar: ko‘krak bezi saratoni, sog‘lom parhez, sog‘lom turmush tarzi, xavf omillari, irsiy moyillik.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## JENSHEN (PANAX GINSENG C.A.MEYER ) O'SIMLIGI ILDIZIDAN OLINGAN QURUQ EKSTRAKTNING NAM TORTISH XOSSASINI O'RGANISH
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.10682054
+- **Status:** Unknown
+- **Last updated:** 2024-07-07T04:42:04.457661+00:00
+
+### Description
+Dorivor o'simliklardan turli xil kasalliklarni davolashda foydalanish an'analari minglab yillar davomida shakllangan. Hozirgi vaqtda kimyo va biotexnologiyaning yutuqlariga qaramay, o'simlik xom ashyosidan olingan dorilarga bo‘lgan ehtiyoj yil sayin oshib bormoqda. O'simlik xom ashyosidan olingan preparatlarni terapevtik ta'sirining o'ziga xos xususiyati shundaki, u kimyoviy sintez natijasida olingan dorilar kabi terapevtik ta'sirni tez va aniq yuzaga chiqara olmaydi. Ammo tabiiy biologik faol moddalarni o'z ichiga olgan dori preparatlar, sintetiklardan farqli o'laroq allergiya keltirib chiqarmaydi, kam zaharliligi bilan organizmga yumshoq ta'sir ko'rsatadi va uzoq muddat foydalanish mumkin. Bularni inobatga olgan holda, jenshen o‘simligining ildizidan olingan quruq ekstrakt asosida organizmning umumiy tonusini oshiruvchi, markaziy asab tizimiga faol ta'sir etuvchi, jismoniy va ruhiy charchoqni kamaytiruvchi va ishtahani yaxshilovchi tabletka dori shaklini yaratish lozim deb topildi.  Jenshen (Panax ginseng C.A.Meyer) ildizining oxirgi bir necha o’n yilliklarda  immunintetni yaxshilovchi, kuch va jinsiy moyillikni oshiruvchi, yurak qon-tomir, qandli diabet va nevrologik kasalliklarga qarshi kurashuvchi ta’sirlari bilan birga antioksidant hamda saratonga qarshi ta’sirlari asosiy va klinik tadqiqotlarda o’rganilgan [1].
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+- C
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## PROFILAKTIKA INSPEKTORINING AHOLI SOG'LIGINI SAQLASH SOHASIDAGI HUQUQBUZARLIKLARNING VIKTIMOLOGIK PROFILAKTIKASI BO'YICHA FAOLIYATINI TAKOMILLASHTIRISH
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.17657329
+- **Status:** Unknown
+- **Last updated:** 2025-11-20T06:13:41.219588+00:00
+
+### Description
+Ushbu maqolada profilaktika inspektorining aholi sog‘ligini saqlash sohasidagi huquqbuzarliklarning viktimologik profilaktikasi bo‘yicha faoliyati va uni takomillashtirishning samarali usullari tahlil qilinadi. Tadqiqot metodlari sifatida normativ-huquqiy tahlil, statistik ma’lumotlarni tahlil qilish, qiyosiy tahlil va amaliy kuzatuvlar ishlatilgan. Maqolada sog‘liqni saqlash tizimidagi huquqbuzarliklar, ularning viktimologik tahlili va profilaktika inspektorining ushbu jarayondagi vazifalari tizimli ravishda yoritilgan. Natijalar shuni ko‘rsatdiki, profilaktika inspektorining faoliyati samaradorligini oshirish, aholi salomatligini himoya qilish va huquqbuzarliklarni oldini olishda muhim ahamiyatga ega.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## AYOLLARDA KO'KRAK BEZI SARATONINI ERTA ANIQLASHDA ZAMONAVIY YONDASHUV
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.7924839
+- **Status:** Unknown
+- **Last updated:** 2024-07-12T03:07:13.226378+00:00
+
+### Description
+Ushbu maqolada ko'krak bezi saratoni, uning kelib chiqishiga sabab bo'luvchi omillar, Respublika ixtisoslashtirilgan onkologiya va radiologiya ilmiy-amaliy tibbiyot markazining Farg'ona filialida 2018 yil davomida ko'krak bezida uchraydigan xavfli va xavfsiz o'sma kasaliklarini erta aniqlash va qiyosiy tashxislashda raqamli mammografiya hamda onkomarkerlarga tekshirilgan bemorlarning tekshiruv natijalari va tahlili, xulosalar to'g'risida bayon etilgan.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## DORIVOR LIMONO'TI O'SIMLIGI QURUQ EKSTRAKTINING NAM TORTISH XOSSASINI O'RGANISH
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.12622389
+- **Status:** Unknown
+- **Last updated:** 2024-07-02T08:30:05.169003+00:00
+
+### Description
+Dorivor limono‘t (Melissa officinalis L.) uzoq yillar davomida dunyoning koʻplab mamlakatlarining xalq va ilmiy tabobatida muvaffaqiyatli qo‘llanilib kelmoqda. Limono‘t o‘simligining o'ziga xosligi shundaki, bu o'simlik sedativ, immunomodulyator, viruslarga qarshi, antigistamin, antioksidant, yallig'lanishga qarshi, mikroblarga qarshi va boshqa xossalarni o‘zida jamlagan yengil kunduzgi fitotrankvilizator xususiyatlarga ega. Shu munosabat bilan, bizni oldimizga qo’yilgan vazifalardan biri limono‘t o'simligi quruq extraktidan tinchlantiruvchi xossaga ega bo’lgan tabletka dori shaklini ishlab chiqishdir. Dorivor limono‘t quruq ekastraktining nam tortish xossasini o’rganish, tabletka tarkibiga qo’shiladigan yordamchi moddalarni tanlashda umumiy xulosaga kelish imkonini beradi.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## DORIVOR LIMON O'TI O'SIMLIGI QURUQ EKSTRAKTINING FIZIK-KIMYOVIY VA TEXNOLOGIK XOSSALARINI O'RGANISH
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.10682088
+- **Status:** Unknown
+- **Last updated:** 2024-07-07T04:41:57.505505+00:00
+
+### Description
+Dorivor limon o’ti quruq extrakti asosida tabletka dori shaklini ishlab chiqarish ilmiy ishimizning maqsadi hisoblanadi. Tabletka dori shaklining tarkibi va texnologiyasini ilmiy asoslash uchun ushbu quruq extraktning fizik-kimyoviy va texnologik xossalari o'rganildi. Olib borilgan tadqiqotlar natijasida tabletka tarkibiga yordamchi moddalar  qo’shish va nam donadorlash usulini qo'llash maqsadga muvofiqligi aniqlandi.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## Formulation and In-Vitro Evaluation of Oral Capsules Containing Ethanol Extract of Ximenia americana used locally for the Management of Breast Cancer
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.8383843
+- **Status:** Unknown
+- **Last updated:** 2024-07-11T05:07:48.330830+00:00
+
+### Description
+Abstract: Ximenia americana stem (XA) bark extract is widely used by several Africa traditional medical practitioners for the treatment of breast cancer and other neoplastic diseases due to its effectiveness, safety and availability. This study was aimed at formulating the extract as a solid pharmaceutical product. The stem bark extract of Ximenia americana was obtained by maceration technique and thereafter screened for its phytochemical contents and in-vitro cytotoxicity. Five different batches of XA granules were prepared by wet granulation technique and their flow properties investigated via standard pharmaceutical methods. Subsequently the granules batches were formulated as capsules. Uniformity of capsule weight, the capsule crushing strength as well as the drug release profiles of each batch were determined. The crude extract yield was 23% w/w and revealed the presence of cardiac glycosides, flavonoids, saponins, and tannin. All the batches of XA granules were fairly free flowing with ranking order of flowability: XA2 ≤ XA4 ≤ XA5 ≤ XA1 ≤ XA3. The capsule weight was uniform as none of the batch deviated from the mean by 5%. All the batches disintegrated to release the active medicament with the pharmacopeia stipulated time of 15 minutes and the capsules crushing strength were well above the official limit of 4.5KgF. The cumulative amount of XA in solution at 45 minutes were above 75%, indicating compliance with the United States Pharmacopeia (USP) standards. There is however the need for the optimization these XA formulations before commercial scale up.
+
+Keywords: Ximenia americana, Herbal medicine, Pharmaceutical formulations.
+
+Title: Formulation and In-Vitro Evaluation of Oral Capsules Containing Ethanol Extract of Ximenia americana used locally for the Management of Breast Cancer
+
+Author: Oyeniyi, Y.J,  Yusuf, O.R.
+
+International Journal of Novel Research in Healthcare and Nursing
+
+ISSN 2394-7330
+
+Vol. 10, Issue 3, September 2023 - December 2023
+
+Page No: 64-72
+
+Novelty Journals
+
+Website: www.noveltyjournals.com
+
+Published Date: 27-September-2023
+
+DOI: https://doi.org/10.5281/zenodo.8383843
+
+Paper Download Link (Source)
+
+https://www.noveltyjournals.com/upload/paper/Formulation%20and%20In-Vitro%20Evaluation-27092023-4.pdf
+
+### Used for
+- safety
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+- safety
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## Fiskal siyosatni rivojlantirishda "yashil" budjet daromadlarini oʻrganish
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.14211456
+- **Status:** Unknown
+- **Last updated:** 2024-11-24T09:30:20.480993+00:00
+
+### Description
+Ushbu maqolada fiskal siyosatni rivojlantirishda “yashil” " budjet daromadlarining ahamiyati va ularni samaraliqoʻllash imkoniyatlari oʻrganilgan. “yashil” moliya vositalarini joriy qilish orqali davlat budjeti daromadlarini oshirishhamda atrof-muhitni muhofaza qilishga qaratilgan loyihalarni moliyalashtirish masalalari tahlil qilingan. Xalqaro tajribaasosida Oʻzbekistonda ekologik soliqlar va toʻlovlar tizimini takomillashtirish, shuningdek, budjet daromadlarini ekologikloyihalarga yoʻnaltirishning istiqbolli yoʻnalishlari koʻrsatib berilgan.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## The tireless researcher and the defender of the nature
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.2550887
+- **Status:** Unknown
+- **Last updated:** 2024-07-25T01:44:01.444841+00:00
+
+### Description
+Becoming Victor Ivanovich Melnik as famous botany is clarified; contribution of the scientist on development of plant geography, phytosozology and introduction of rare species of natural flora is opened. It is marked Victor Ivanovich’s role as founder of school of phytosozology in Ukraine. His most important scientific works are represented.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## QORAQALPOG'ISTON RESPUBLIKASI ShAROITIDA SIGIRLAR BEPUShTLIKLARNING SABABLARI VA GEMOTOLOGIK KO'RSATKICHLAR
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.18085820
+- **Status:** Unknown
+- **Last updated:** 2025-12-29T12:38:21.416359+00:00
+
+### Description
+UDK: : 636. 082. 454: 616
+QORAQALPOG‘ISTON RESPUBLIKASI ShAROITIDA SIGIRLAR BEPUShTLIKLARNING SABABLARI VA GEMOTOLOGIK KO‘RSATKICHLAR
+Eshburiev B.M. 
+Ilmiy rahbar, v.f.d., professor, SamVMChBU Nukus filiali.
+Raximov O.R. 
+tayanch doktorant, SamVMChBU Nukus filiali.
+https://doi.org/10.5281/zenodo.18085820
+Annotatsiya: Maqolada Qoraqalpog‘iston respublikasining qoramolchilikka ixtisoslashgan fermer xo‘jaliklari sharoitida parvarishlanayotgan sigirlarda bepushtliklarning sabablari bo‘g‘oz sigirlarni sog‘indan chiqarilgan davrida oziqa ratsionlarini takomillashmaganligi, vitaminlar va mikroelementlarning yetishmasligi hisoblanib, sigirlar tuqqandan keyin laktatsiyaning kuchayishi davrida sigirlar organizmining to‘yimli moddalar, vitamin va mineral moddalarga nisbatan organizm ehtiyojlarining qondirilmasligi ularda alimentar-iqlimiy xarakterli bepushtliklarning rivojlanishiga sabab bo‘lishi bayon etilgan. 
+Kalit so‘zlar: alimentar-iqlimiy,bepushtlik, hazmlanuvchi protein, qand, karotin, kalsiy, fosfor, vitaminlar, mikroelementlar, gemoglobin, gipokobaltoz, alimentar anemiya, osteodistrofiya.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## PROFILAKTIKA INSPEKTORINING MA'MURIY HUDUDDA HUQUQBUZARLIKLARNING BARVAQT PROFILAKTIKASINI TA'MINLASHDA JAMOATCHILIK PATRUL GURUHLARI BILAN OʻZARO HAMKORLIGINI TAKOMILLASHTIRISH
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.17577768
+- **Status:** Unknown
+- **Last updated:** 2025-11-11T06:24:21.181132+00:00
+
+### Description
+Ushbu maqolada profilaktika inspektorining ma’muriy hududlarda huquqbuzarliklarning barvaqt profilaktikasini amalga oshirishda jamoatchilik patrul guruhlari bilan hamkorlik faoliyatini takomillashtirish masalalari tahlil qilinadi. Jamoatchilik nazoratining samarali yo‘lga qo‘yilishi, aholi bilan bevosita muloqotning kuchaytirilishi va fuqarolarning huquqiy madaniyatini oshirish orqali jinoyatchilikka qarshi kurashish tizimini mustahkamlash yo‘llari ko‘rsatib o‘tiladi.
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## Сriminal Legal Analysis of Human Trafficking in Ukraine under Martial Law
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.15399705
+- **Status:** Unknown
+- **Last updated:** 2025-05-13T21:12:00.777438+00:00
+
+### Description
+(none)
+
+### Used for
+(none)
+
+### Input formats
+(none)
+
+### Supported languages
+(none)
+
+### Supported inputs
+(none)
+
+### Properties verified
+(none)
+
+### Techniques
+(none)
+
+### External tools
+(none)
+
+### Examples
+(none)
+
+### References
+(none)
+
+
+---
+
+## MFY XODIMLARINING O'ZARO HAMKORLIKDAGI FAOLIYATI IJTIMOIY-PSIXOLOGIK MUAMMO SIFATIDA O'RGANILISHI
+
+- **Website:** N/A
+- **DOI:** 10.5281/zenodo.12737608
+- **Status:** Unknown
+- **Last updated:** 2024-07-13T14:04:26.171223+00:00
+
+### Description
+Maqolada MFY xodimlari sotsial-psixologik kompetentligini asosini psixologik munosabatlar, mahalla raisi  va xodimlar o‘rtasida o‘zaro hamjihatlikni tashkil etishdan iborat psixologik  jihatlar yoritilgan.
 
 ### Used for
 (none)
@@ -3579,17 +4223,16 @@ Three variables are available in this repository at 0.1° x 0.1° resolution (~1
 
 ---
 
-## Data and statistical code for "Reconciling biodiversity with timber production and revenue via an intensive forest management experiment"
+## The anthelmintic effects of probiotics against Giardia intestinalis infection: A narrative review
 
 - **Website:** N/A
-- **DOI:** 10.5281/zenodo.5018478
+- **DOI:** 10.12692/ijb/24.5.161-171
 - **Status:** Unknown
-- **Last updated:** 2025-04-30T07:03:46.164008+00:00
+- **Last updated:** 2025-09-21T05:09:35.890932+00:00
 
 ### Description
-Abstract
-
-Understanding how land-management intensification shapes the relationships between biodiversity, yield and economic benefit is critical for managing natural resources. Yet, manipulative experiments that test how herbicides affect these relationships are scarce, particularly in forest ecosystems where considerable time lags exist between harvest revenue and initial investments. We assessed these relationships by combining 7 years of biodiversity surveys (>800 taxa) and forecasts of timber yield and economic return from a replicated, large-scale experiment that manipulated herbicide application intensity in operational timber plantations. Herbicides reduced species richness across trophic groups (-18%), but responses by higher-level trophic groups were more variable (0–38% reduction) than plant responses (-40%). Financial discounting, a conventional economic method to standardize past and future cashflows, strongly modified biodiversity-revenue relationships caused by management intensity. Despite a projected 28% timber yield gain with herbicides, biodiversity-revenue tradeoffs were muted when opportunity costs were high (i.e., economic discount rates ≥7%). Although herbicides can drive biodiversity-yield tradeoffs, under certain conditions, financial discounting provides opportunities to reconcile biodiversity conservation with revenue.
+Giardia intestinalis, also known as Giardia lamblia or Giardia duodenale, is a parasite causing giardiasis, a diarrheal disease, infecting over 1 million people annually. It spreads through contaminated water or food, primarily via fecal-oral transmission. Diagnosis relies on stool examination, and treatment involves antibiotics like Metronidazole or Nitazoxanide. However, these medications may induce dangerous side effects. Probiotics, beneficial microbes with health benefits, offer an alternative approach to treating giardiasis, showing promising results in recent studies. A narrative review was employed for the study. The PRISMA method was used as an assessment tool, whereas the PICO tool was used to answer questions for this review. Investigating probiotics’ potential to combat Giardia intestinalis infection reveals promising strategies for addressing parasitic diseases through symbiotic approaches. Understanding the mechanisms behind probiotics’ anthelmintic effects is crucial for establishing their protective role in the host. This involves colonization and recovery of damaged intestinal mucosa, exclusion of pathogens, bacteriocin production, and modification of enzymatic activities, which act synergistically to regulate the normal function of tissues. The exploration of probiotics as a potential strategy for combating Giardia intestinalis infection has revealed promising anthelmintic effects with significant implications for preventive and therapeutic approaches to managing this prevalent gastrointestinal parasite.
+published by the  International Journal of Biosciences | IJB
 
 ### Used for
 (none)
@@ -3621,15 +4264,20 @@ Understanding how land-management intensification shapes the relationships betwe
 
 ---
 
-## PATTERN RECOGNITION USING CONTEXTDEPENDENT MEMORY MODEL (CDMM) IN MULTIMODAL AUTHENTICATION SYSTEM
+## An optimized method towards formal verification of mixed signals using differential fed neural network over FFNN
 
 - **Website:** N/A
-- **DOI:** 10.5281/zenodo.15691052
+- **DOI:** 10.11591/ijece.v9i5.pp3423-3431
 - **Status:** Unknown
-- **Last updated:** 2025-06-18T14:17:28.104536+00:00
+- **Last updated:** 2024-07-19T15:23:51.680036+00:00
 
 ### Description
-Pattern recognition is one of the prime concepts in current technologies in both private and public sectors.The analysis and recognition of two or more patterns is a complex task due to several factors. Theconsideration of two or more patterns requires huge space for keeping the storage media as well ascomputational aspect. Vector logic gives very good strategy for recognition of patterns. This paperproposes pattern recognition in multimodal authentication system with the use of vector logic and makesthe computation model hard and less error rate. Using PCA two to three biometric patterns will be fusionand then various key sizes will be extracted using LU factorization approach. The selected keys will becombined using vector logic, which introduces a memory model often called Context Dependent MemoryModel (CDMM) as computational model in multimodal authentication system that gives very accurate andvery effective outcome for authentication as well as verification. In the verification step, Mean SquareError (MSE) and Normalized Correlation (NC) as metrics to minimize the error rate for the proposedmodel and the performance analysis will be presented.
+Today, the semiconductor industries are rapidly usinganalog and mixed signals to achieve cost-effective solutions on a System on Chip (SoC) design. The SoC device is a part of analog, digital and essential mixed-signal models/circuits merged on a semiconductor device, which provides the platform to build modern retail/consumer electronics appliances with smart technology. In order to evaluate the mixed signals, the conventional approaches are not effective with respect to its performance, time and
+manufacturing cost. Thus, the recent researches were much interested in formal verification technique as it provides the evidence of conscious algorithms in a system. The demand for formal verification in the SoC designs in the context of software and hardware platform is high because of its cost and accuracy. Thus, the paper introduces atechnique of formal verification for mixed signals by using training models of the Differential fed neural network (DFNN) over feedforward neural network (FFNN). The formal verification is performed through equivalence checking by using
+recently adopted designs as reference designs. The outcomes of the
+verification techniques suggests that DFNN based technique improves the
+training accuracy and optimizes the hardware resources like area, power than
+the FFNN based technique.
 
 ### Used for
 (none)
@@ -3647,606 +4295,7 @@ Pattern recognition is one of the prime concepts in current technologies in both
 (none)
 
 ### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## BOLALAR IMMUN TIZIMINI MUSTAHKAMLASHDA ECHINATSEA PURPUREA O'SIMLIGINING O'RNI
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.14926106
-- **Status:** Unknown
-- **Last updated:** 2025-02-25T16:33:10.663859+00:00
-
-### Description
-Ushbu maqolada echinatsiya purpura o‘simligining bolalar immun tizimini mustahkamlashdagi o‘rni tahlil qilinadi. Xalq tabobatida ushbu o‘simlik keng qo‘llanilib, uning immunomodulyator xususiyatlari ilmiy jihatdan ham o‘rganilgan. Tadqiqot natijalariga ko‘ra, echinatsiya purpuraning muntazam iste’moli bolalarda infeksion kasalliklarga chalinish ehtimolini kamaytirishi aniqlangan. Shuningdek, maqolada echinatsiya purpuraning qo‘llash usullari va ehtiyot choralari muhokama qilinadi.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## KO'KRAK BEZI SARATONINING RIVOJLANISHIDA TIBBIY-BIOLOGIK VA IJTIMOIY-GIGIENIK XAVF OMILLARINING O'RNINI BAHOLASH
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.10394466
-- **Status:** Unknown
-- **Last updated:** 2024-07-07T19:18:23.650032+00:00
-
-### Description
-Normatova SH.A., Parpiyeva O.R.
-Central Asian Medical University 
-e.mail: o.r.parpiyeva@pf.fdu.uz
- 
-Annotatsiya. So‘nggi yillarda turmush tarzi omillari, jumladan, parhez, tana vazni va jismoniy faollik ko‘krak bezi saratoni xavfining yuqori bo‘lishi bilan bog‘liq bo‘lishi mumkin bo‘lgan dalillar ortib bormoqda. Biroq, parhez omillarining ko‘krak bezi saratoni qaytalanishi va o‘limga ta’siri aniqlanmagan. Olib borilgan so‘nggi ilmiy tadqiqotlardan olingan ma’lumotlari shuni ko‘rsatadiki, qayta ishlanmagan don, sabzavot, meva, yong‘oq va zaytun moyini ko‘p iste’mol qilish, shuningdek, to‘yingan yog‘li kislotalar va qizil go‘shtni o‘rtacha yoki kam miqdorda iste’mol qilish bilan tavsiflangan sog‘lom ovqatlanish sxemasi ko‘krak bezi saratoni tashxisidan keyin umumiy omon qolishni yaxshilashi mumkin. Shu sababli, ko‘krak bezi saratoni bemorlarida ovqatlanish aralashuvi multimodal terapevtik yondashuvning ajralmas qismi sifatida qaralishi mumkin. 
-Kalit so‘zlar: ko‘krak bezi saratoni, sog‘lom parhez, sog‘lom turmush tarzi, xavf omillari, irsiy moyillik.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Fiskal siyosatni rivojlantirishda "yashil" budjet daromadlarini oʻrganish
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.14211456
-- **Status:** Unknown
-- **Last updated:** 2024-11-24T09:30:20.480993+00:00
-
-### Description
-Ushbu maqolada fiskal siyosatni rivojlantirishda “yashil” " budjet daromadlarining ahamiyati va ularni samaraliqoʻllash imkoniyatlari oʻrganilgan. “yashil” moliya vositalarini joriy qilish orqali davlat budjeti daromadlarini oshirishhamda atrof-muhitni muhofaza qilishga qaratilgan loyihalarni moliyalashtirish masalalari tahlil qilingan. Xalqaro tajribaasosida Oʻzbekistonda ekologik soliqlar va toʻlovlar tizimini takomillashtirish, shuningdek, budjet daromadlarini ekologikloyihalarga yoʻnaltirishning istiqbolli yoʻnalishlari koʻrsatib berilgan.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## JENSHEN (PANAX GINSENG C.A.MEYER ) O'SIMLIGI ILDIZIDAN OLINGAN QURUQ EKSTRAKTNING NAM TORTISH XOSSASINI O'RGANISH
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.10682054
-- **Status:** Unknown
-- **Last updated:** 2024-07-07T04:42:04.457661+00:00
-
-### Description
-Dorivor o'simliklardan turli xil kasalliklarni davolashda foydalanish an'analari minglab yillar davomida shakllangan. Hozirgi vaqtda kimyo va biotexnologiyaning yutuqlariga qaramay, o'simlik xom ashyosidan olingan dorilarga bo‘lgan ehtiyoj yil sayin oshib bormoqda. O'simlik xom ashyosidan olingan preparatlarni terapevtik ta'sirining o'ziga xos xususiyati shundaki, u kimyoviy sintez natijasida olingan dorilar kabi terapevtik ta'sirni tez va aniq yuzaga chiqara olmaydi. Ammo tabiiy biologik faol moddalarni o'z ichiga olgan dori preparatlar, sintetiklardan farqli o'laroq allergiya keltirib chiqarmaydi, kam zaharliligi bilan organizmga yumshoq ta'sir ko'rsatadi va uzoq muddat foydalanish mumkin. Bularni inobatga olgan holda, jenshen o‘simligining ildizidan olingan quruq ekstrakt asosida organizmning umumiy tonusini oshiruvchi, markaziy asab tizimiga faol ta'sir etuvchi, jismoniy va ruhiy charchoqni kamaytiruvchi va ishtahani yaxshilovchi tabletka dori shaklini yaratish lozim deb topildi.  Jenshen (Panax ginseng C.A.Meyer) ildizining oxirgi bir necha o’n yilliklarda  immunintetni yaxshilovchi, kuch va jinsiy moyillikni oshiruvchi, yurak qon-tomir, qandli diabet va nevrologik kasalliklarga qarshi kurashuvchi ta’sirlari bilan birga antioksidant hamda saratonga qarshi ta’sirlari asosiy va klinik tadqiqotlarda o’rganilgan [1].
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-- C
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## PROFILAKTIKA INSPEKTORINING AHOLI SOG'LIGINI SAQLASH SOHASIDAGI HUQUQBUZARLIKLARNING VIKTIMOLOGIK PROFILAKTIKASI BO'YICHA FAOLIYATINI TAKOMILLASHTIRISH
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.17657329
-- **Status:** Unknown
-- **Last updated:** 2025-11-20T06:13:41.219588+00:00
-
-### Description
-Ushbu maqolada profilaktika inspektorining aholi sog‘ligini saqlash sohasidagi huquqbuzarliklarning viktimologik profilaktikasi bo‘yicha faoliyati va uni takomillashtirishning samarali usullari tahlil qilinadi. Tadqiqot metodlari sifatida normativ-huquqiy tahlil, statistik ma’lumotlarni tahlil qilish, qiyosiy tahlil va amaliy kuzatuvlar ishlatilgan. Maqolada sog‘liqni saqlash tizimidagi huquqbuzarliklar, ularning viktimologik tahlili va profilaktika inspektorining ushbu jarayondagi vazifalari tizimli ravishda yoritilgan. Natijalar shuni ko‘rsatdiki, profilaktika inspektorining faoliyati samaradorligini oshirish, aholi salomatligini himoya qilish va huquqbuzarliklarni oldini olishda muhim ahamiyatga ega.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## AYOLLARDA KO'KRAK BEZI SARATONINI ERTA ANIQLASHDA ZAMONAVIY YONDASHUV
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.7924839
-- **Status:** Unknown
-- **Last updated:** 2024-07-12T03:07:13.226378+00:00
-
-### Description
-Ushbu maqolada ko'krak bezi saratoni, uning kelib chiqishiga sabab bo'luvchi omillar, Respublika ixtisoslashtirilgan onkologiya va radiologiya ilmiy-amaliy tibbiyot markazining Farg'ona filialida 2018 yil davomida ko'krak bezida uchraydigan xavfli va xavfsiz o'sma kasaliklarini erta aniqlash va qiyosiy tashxislashda raqamli mammografiya hamda onkomarkerlarga tekshirilgan bemorlarning tekshiruv natijalari va tahlili, xulosalar to'g'risida bayon etilgan.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## DORIVOR LIMONO'TI O'SIMLIGI QURUQ EKSTRAKTINING NAM TORTISH XOSSASINI O'RGANISH
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.12622389
-- **Status:** Unknown
-- **Last updated:** 2024-07-02T08:30:05.169003+00:00
-
-### Description
-Dorivor limono‘t (Melissa officinalis L.) uzoq yillar davomida dunyoning koʻplab mamlakatlarining xalq va ilmiy tabobatida muvaffaqiyatli qo‘llanilib kelmoqda. Limono‘t o‘simligining o'ziga xosligi shundaki, bu o'simlik sedativ, immunomodulyator, viruslarga qarshi, antigistamin, antioksidant, yallig'lanishga qarshi, mikroblarga qarshi va boshqa xossalarni o‘zida jamlagan yengil kunduzgi fitotrankvilizator xususiyatlarga ega. Shu munosabat bilan, bizni oldimizga qo’yilgan vazifalardan biri limono‘t o'simligi quruq extraktidan tinchlantiruvchi xossaga ega bo’lgan tabletka dori shaklini ishlab chiqishdir. Dorivor limono‘t quruq ekastraktining nam tortish xossasini o’rganish, tabletka tarkibiga qo’shiladigan yordamchi moddalarni tanlashda umumiy xulosaga kelish imkonini beradi.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## MFY XODIMLARINING O'ZARO HAMKORLIKDAGI FAOLIYATI IJTIMOIY-PSIXOLOGIK MUAMMO SIFATIDA O'RGANILISHI
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.12737608
-- **Status:** Unknown
-- **Last updated:** 2024-07-13T14:04:26.171223+00:00
-
-### Description
-Maqolada MFY xodimlari sotsial-psixologik kompetentligini asosini psixologik munosabatlar, mahalla raisi  va xodimlar o‘rtasida o‘zaro hamjihatlikni tashkil etishdan iborat psixologik  jihatlar yoritilgan.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## QORAQALPOG'ISTON RESPUBLIKASI ShAROITIDA SIGIRLAR BEPUShTLIKLARNING SABABLARI VA GEMOTOLOGIK KO'RSATKICHLAR
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.18085820
-- **Status:** Unknown
-- **Last updated:** 2025-12-29T12:38:21.416359+00:00
-
-### Description
-UDK: : 636. 082. 454: 616
-QORAQALPOG‘ISTON RESPUBLIKASI ShAROITIDA SIGIRLAR BEPUShTLIKLARNING SABABLARI VA GEMOTOLOGIK KO‘RSATKICHLAR
-Eshburiev B.M. 
-Ilmiy rahbar, v.f.d., professor, SamVMChBU Nukus filiali.
-Raximov O.R. 
-tayanch doktorant, SamVMChBU Nukus filiali.
-https://doi.org/10.5281/zenodo.18085820
-Annotatsiya: Maqolada Qoraqalpog‘iston respublikasining qoramolchilikka ixtisoslashgan fermer xo‘jaliklari sharoitida parvarishlanayotgan sigirlarda bepushtliklarning sabablari bo‘g‘oz sigirlarni sog‘indan chiqarilgan davrida oziqa ratsionlarini takomillashmaganligi, vitaminlar va mikroelementlarning yetishmasligi hisoblanib, sigirlar tuqqandan keyin laktatsiyaning kuchayishi davrida sigirlar organizmining to‘yimli moddalar, vitamin va mineral moddalarga nisbatan organizm ehtiyojlarining qondirilmasligi ularda alimentar-iqlimiy xarakterli bepushtliklarning rivojlanishiga sabab bo‘lishi bayon etilgan. 
-Kalit so‘zlar: alimentar-iqlimiy,bepushtlik, hazmlanuvchi protein, qand, karotin, kalsiy, fosfor, vitaminlar, mikroelementlar, gemoglobin, gipokobaltoz, alimentar anemiya, osteodistrofiya.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## DORIVOR LIMON O'TI O'SIMLIGI QURUQ EKSTRAKTINING FIZIK-KIMYOVIY VA TEXNOLOGIK XOSSALARINI O'RGANISH
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.10682088
-- **Status:** Unknown
-- **Last updated:** 2024-07-07T04:41:57.505505+00:00
-
-### Description
-Dorivor limon o’ti quruq extrakti asosida tabletka dori shaklini ishlab chiqarish ilmiy ishimizning maqsadi hisoblanadi. Tabletka dori shaklining tarkibi va texnologiyasini ilmiy asoslash uchun ushbu quruq extraktning fizik-kimyoviy va texnologik xossalari o'rganildi. Olib borilgan tadqiqotlar natijasida tabletka tarkibiga yordamchi moddalar  qo’shish va nam donadorlash usulini qo'llash maqsadga muvofiqligi aniqlandi.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Formulation and In-Vitro Evaluation of Oral Capsules Containing Ethanol Extract of Ximenia americana used locally for the Management of Breast Cancer
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.8383843
-- **Status:** Unknown
-- **Last updated:** 2024-07-11T05:07:48.330830+00:00
-
-### Description
-Abstract: Ximenia americana stem (XA) bark extract is widely used by several Africa traditional medical practitioners for the treatment of breast cancer and other neoplastic diseases due to its effectiveness, safety and availability. This study was aimed at formulating the extract as a solid pharmaceutical product. The stem bark extract of Ximenia americana was obtained by maceration technique and thereafter screened for its phytochemical contents and in-vitro cytotoxicity. Five different batches of XA granules were prepared by wet granulation technique and their flow properties investigated via standard pharmaceutical methods. Subsequently the granules batches were formulated as capsules. Uniformity of capsule weight, the capsule crushing strength as well as the drug release profiles of each batch were determined. The crude extract yield was 23% w/w and revealed the presence of cardiac glycosides, flavonoids, saponins, and tannin. All the batches of XA granules were fairly free flowing with ranking order of flowability: XA2 ≤ XA4 ≤ XA5 ≤ XA1 ≤ XA3. The capsule weight was uniform as none of the batch deviated from the mean by 5%. All the batches disintegrated to release the active medicament with the pharmacopeia stipulated time of 15 minutes and the capsules crushing strength were well above the official limit of 4.5KgF. The cumulative amount of XA in solution at 45 minutes were above 75%, indicating compliance with the United States Pharmacopeia (USP) standards. There is however the need for the optimization these XA formulations before commercial scale up.
-
-Keywords: Ximenia americana, Herbal medicine, Pharmaceutical formulations.
-
-Title: Formulation and In-Vitro Evaluation of Oral Capsules Containing Ethanol Extract of Ximenia americana used locally for the Management of Breast Cancer
-
-Author: Oyeniyi, Y.J,  Yusuf, O.R.
-
-International Journal of Novel Research in Healthcare and Nursing
-
-ISSN 2394-7330
-
-Vol. 10, Issue 3, September 2023 - December 2023
-
-Page No: 64-72
-
-Novelty Journals
-
-Website: www.noveltyjournals.com
-
-Published Date: 27-September-2023
-
-DOI: https://doi.org/10.5281/zenodo.8383843
-
-Paper Download Link (Source)
-
-https://www.noveltyjournals.com/upload/paper/Formulation%20and%20In-Vitro%20Evaluation-27092023-4.pdf
-
-### Used for
-- safety
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-- safety
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## The tireless researcher and the defender of the nature
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.2550887
-- **Status:** Unknown
-- **Last updated:** 2024-07-25T01:44:01.444841+00:00
-
-### Description
-Becoming Victor Ivanovich Melnik as famous botany is clarified; contribution of the scientist on development of plant geography, phytosozology and introduction of rare species of natural flora is opened. It is marked Victor Ivanovich’s role as founder of school of phytosozology in Ukraine. His most important scientific works are represented.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## PROFILAKTIKA INSPEKTORINING MA'MURIY HUDUDDA HUQUQBUZARLIKLARNING BARVAQT PROFILAKTIKASINI TA'MINLASHDA JAMOATCHILIK PATRUL GURUHLARI BILAN OʻZARO HAMKORLIGINI TAKOMILLASHTIRISH
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.17577768
-- **Status:** Unknown
-- **Last updated:** 2025-11-11T06:24:21.181132+00:00
-
-### Description
-Ushbu maqolada profilaktika inspektorining ma’muriy hududlarda huquqbuzarliklarning barvaqt profilaktikasini amalga oshirishda jamoatchilik patrul guruhlari bilan hamkorlik faoliyatini takomillashtirish masalalari tahlil qilinadi. Jamoatchilik nazoratining samarali yo‘lga qo‘yilishi, aholi bilan bevosita muloqotning kuchaytirilishi va fuqarolarning huquqiy madaniyatini oshirish orqali jinoyatchilikka qarshi kurashish tizimini mustahkamlash yo‘llari ko‘rsatib o‘tiladi.
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Сriminal Legal Analysis of Human Trafficking in Ukraine under Martial Law
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.15399705
-- **Status:** Unknown
-- **Last updated:** 2025-05-13T21:12:00.777438+00:00
-
-### Description
-(none)
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
+- neural network verification techniques
 
 ### External tools
 (none)
@@ -4300,57 +4349,15 @@ This study details the creation and assessment of a Convolutional Neural Network
 
 ---
 
-## The Double-Sided Information Bottleneck Function
+## Loss of action-related function and connectivity in the blind extrastriate body area
 
 - **Website:** N/A
-- **DOI:** 10.5281/zenodo.7299336
+- **DOI:** 10.3389/fnins.2023.973525
 - **Status:** Unknown
-- **Last updated:** 2024-07-15T19:20:25.539098+00:00
+- **Last updated:** 2024-07-03T08:14:37.514051+00:00
 
 ### Description
-Entropy 2022, 24, 1321. https://doi.org/10.3390/e24091321
-
-### Used for
-(none)
-
-### Input formats
-(none)
-
-### Supported languages
-(none)
-
-### Supported inputs
-(none)
-
-### Properties verified
-(none)
-
-### Techniques
-(none)
-
-### External tools
-(none)
-
-### Examples
-(none)
-
-### References
-(none)
-
-
----
-
-## Long-term follow-up observations of extreme coronal line emitting galaxies
-
-- **Website:** N/A
-- **DOI:** 10.5281/zenodo.10635862
-- **Status:** Unknown
-- **Last updated:** 2024-02-26T12:23:43.160788+00:00
-
-### Description
-Supplementary material to DESI's publication 'Long-term follow-up observations of extreme coronal line emitting galaxies' to comply with the data management plan.
-
-Includes machine readable information for the replication of all figures in the paper.
+The Extrastriate Body Area (EBA) participates in the visual perception and motor actions of body parts. We recently showed that EBA’s perceptual function develops independently of visual experience, responding to stimuli with body-part information in a supramodal fashion. However, it is still unclear if the EBA similarly maintains its action-related function. Here, we used fMRI to study motor-evoked responses and connectivity patterns in the congenitally blind brain. We found that, unlike the case of perception, EBA does not develop an action-related response without visual experience. In addition, we show that congenital blindness alters EBA’s connectivity profile in a counterintuitive way—functional connectivity with sensorimotor cortices dramatically decreases, whereas connectivity with perception-related visual occipital cortices remains high. To the best of our knowledge, we show for the first time that action-related functions and connectivity in the visual cortex could be contingent on visuomotor experience. We further discuss the role of the EBA within the context of visuomotor control and predictive coding theory.
 
 ### Used for
 (none)
